@@ -5,7 +5,7 @@ const SUBJECTS = {
   "name": "Psikologia",
   "kick": "2. Batxilergoa",
   "color": "var(--psi)",
-  "intro": "<strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia: bederatzi teoria-gai, beren txartel eta galdetegiekin, esperimentu klasikoak, arrazoitzeko kasu klinikoak eta Filosofian ikasten duzunerako zubiak. Pixkanaka zabalduko da.",
+  "intro": "<strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia: hamaika teoria-gai, bakoitza bere txartel eta galdetegiekin, esperimentu klasikoak, arrazoitzeko kasu klinikoak eta Filosofian ikasten duzunarekiko zubiak. Zabalduz joango da.",
   "mats": [],
   "tools": [
    [
@@ -355,6 +355,21 @@ const DECKS = {
     "🍸",
     "Koktel efektua",
     "Zarata artean elkarrizketa bati jarraitzen diogu, baina gure izena entzuten dugu beste batean (Cherry, 1953): arretaren iragazkia ez da erabatekoa."
+   ],
+   [
+    "🧩",
+    "Agnosia",
+    "Ikusi bai, baina ezagutu ez: ikusmenak funtzionatzen du, baina pertsonak ez daki zer objektu duen aurrean."
+   ],
+   [
+    "🙂",
+    "Prosopagnosia",
+    "Aurpegiak ezagutzeko ezintasuna, baita familiakoenak ere."
+   ],
+   [
+    "🎯",
+    "AFHN",
+    "Haurtzaroan hasten den nahasmendua: arretari eusteko zailtasuna, gehiegizko jarduera eta inpultsibotasuna, hainbat esparrutan."
    ]
   ]
  },
@@ -858,6 +873,16 @@ const DECKS = {
     "↔️",
     "Lewinen gatazkak",
     "Erakarpen-erakarpen, saihespen-saihespen eta erakarpen-saihespen gatazkak."
+   ],
+   [
+    "💪",
+    "Erlaxazio muskular progresiboa",
+    "Jacobson: muskuluak taldeka tenkatu eta askatzea, tentsioa desegiten ikasteko."
+   ],
+   [
+    "🧘",
+    "Arreta osoa (mindfulness)",
+    "Oraingo uneari arreta jartzea, nahita eta epaitu gabe (Kabat-Zinn, 1979). Neurri batean laguntzen du; ez da denerako erremedioa."
    ]
   ]
  },
@@ -995,6 +1020,11 @@ const DECKS = {
     "💬",
     "Terapiak funtzionatzen al du?",
     "Smith eta Glass (1977): terapia jasotzen duen batez besteko pertsona hobeto geratzen da terapiarik jasotzen ez duten lau pertsonatik hiru baino."
+   ],
+   [
+    "🎢",
+    "Nahasmendu bipolarra",
+    "Depresio-aldiak eta mania-aldiak (euforia, lo gutxi, arrisku-jokabideak) txandakatzen dira, eta egunak edo asteak irauten dute."
    ]
   ]
  },
@@ -1107,6 +1137,285 @@ const DECKS = {
     "📝",
     "Baimen informatua",
     "Ikerketa batean parte hartzea askatasunez onartzea, zertan datzan jakinda eta uzteko eskubidearekin."
+   ],
+   [
+    "🏫",
+    "Sozializazioa",
+    "Arauak, balioak eta rolak barneratzeko prozesua: lehen mailakoa (familia) eta bigarren mailakoa (eskola, lagunak, hedabideak)."
+   ],
+   [
+    "🌏",
+    "Ni independentea eta interdependentea",
+    "Markus eta Kitayama (1991): norbere burua norberaren ezaugarrien bidez edo harremanen bidez ulertzea, kulturaren arabera."
+   ],
+   [
+    "🌍",
+    "WEIRD laginak",
+    "Henrich (2010): ia psikologia osoa mendebaldeko gizarte aberatsetako eta ikasketak dituzten pertsonekin egin da."
+   ],
+   [
+    "🎭",
+    "Estereotipoaren mehatxua",
+    "Estereotipo negatibo bat berresteko beldurrak errendimendua jaitsi dezake (Steele eta Aronson, 1995). Haren tamaina eztabaidan dago."
+   ]
+  ]
+ },
+ "psi-afectividad": {
+  "name": "Afektibitatea, loturak eta sexualitatea",
+  "subject": "psi",
+  "orden": 10,
+  "cards": [
+   [
+    "🪞",
+    "Autokontzeptua",
+    "Pertsona batek bere buruaz duen ideia: nola deskribatzen duen bere burua."
+   ],
+   [
+    "⚖️",
+    "Autoestimua",
+    "Pertsona batek bere buruaz egiten duen balorazioa. Autokontzeptuak deskribatu egiten du; autoestimuak epaitu."
+   ],
+   [
+    "➗",
+    "Jamesen formula",
+    "Autoestimua = arrakastak / asmoak (1890). Gora egiten du gehiago lortuz edo gutxiago nahi izanez."
+   ],
+   [
+    "📱",
+    "Konparazio soziala",
+    "Geure burua besteekin neurtuz baloratzea (Festinger, 1954). Sare sozialek biderkatu egiten dute."
+   ],
+   [
+    "🤝",
+    "Autoerrukia",
+    "Zerbait gaizki ateratzen denean norberak bere burua adeitasunez tratatzea, lagun bat bezala (Neff, 2003)."
+   ],
+   [
+    "🏝️",
+    "Oinarri segurua",
+    "Atxikimendu-figura, haurra esploratzera ausartzeko abiapuntua (Bowlby)."
+   ],
+   [
+    "🚪",
+    "Egoera arrotza",
+    "Ainsworthen proba: ama atera eta itzuli egiten da, eta haurraren erreakzioa behatzen da."
+   ],
+   [
+    "🧸",
+    "Atxikimendu motak",
+    "Segurua, saihestzailea eta anbibalentea (Ainsworth); gero desantolatua gehitu zen."
+   ],
+   [
+    "💑",
+    "Helduen atxikimendua",
+    "Hazan eta Shaver (1987): bikote-maitasuna ere atxikimendu-prozesu bat da."
+   ],
+   [
+    "🏘️",
+    "Hurbiltasuna",
+    "Batez ere hurbil dugunaren lagun egiten gara (Festinger, Schachter eta Back, 1950)."
+   ],
+   [
+    "🔁",
+    "Esposizio hutsaren efektua",
+    "Askotan ikusten duguna gehiago gustatzen zaigu (Zajonc, 1968)."
+   ],
+   [
+    "🔺",
+    "Maitasunaren teoria triangeluarra",
+    "Sternberg (1986): intimitatea, pasioa eta konpromisoa."
+   ],
+   [
+    "🌹",
+    "Maitasun erromantikoa (Sternberg)",
+    "Intimitatea eta pasioa, konpromisorik gabe."
+   ],
+   [
+    "🍊",
+    "Laranja erdiaren mitoa",
+    "Bakoitzarentzat pertsona bakarra dagoela patuak emanda sinestea. Platonen Oturuntza lanean Aristofanesek egiten duen hitzalditik dator."
+   ],
+   [
+    "🎨",
+    "Maitatzearen artea",
+    "Fromm (1956): maitatzen ikasi egiten da. Zaintza, erantzukizuna, errespetua eta ezagutza."
+   ],
+   [
+    "⛓️",
+    "Mendekotasun afektiboa",
+    "Beste pertsonaren muturreko beharra, hura galtzeko beldur biziarekin."
+   ],
+   [
+    "💡",
+    "Gas-argia",
+    "Gertatutakoa ukatzea, harik eta beste pertsonak bere memoriaz eta bere irizpideaz zalantza egiten duen arte."
+   ],
+   [
+    "🔄",
+    "Indarkeriaren zikloa",
+    "Walker (1979): tentsioa, erasoa eta damua, behin eta berriz errepikatzen direnak."
+   ],
+   [
+    "✅",
+    "Onespena",
+    "Akordio askea, kontzientea, zehatza eta itzulgarria. Isiltasuna ez da baietza."
+   ],
+   [
+    "🧬",
+    "Sexua eta generoa",
+    "Sexua: ezaugarri biologikoak. Generoa: gizarte bakoitzak gizonengandik eta emakumeengandik espero duena."
+   ],
+   [
+    "🧭",
+    "Orientazioa eta identitatea",
+    "Orientazioa: norenganako erakarpena sentitzen den. Genero-identitatea: gizon, emakume edo beste identitate bat izatearen barne-bizipena."
+   ],
+   [
+    "📋",
+    "Hookerren azterlana",
+    "1957: adituek ez zituzten gizon homosexualak eta heterosexualak bereizi haien egokitzapen psikologikoaren arabera."
+   ],
+   [
+    "🌧️",
+    "Gutxiengoen estresa",
+    "Diskriminazioarekin bizitzeak eragiten duen higadura erantsia (Meyer, 2003)."
+   ]
+  ]
+ },
+ "psi-vida": {
+  "name": "Psikologia bizitzan",
+  "subject": "psi",
+  "orden": 11,
+  "cards": [
+   [
+    "⚡",
+    "Zaurgarritasun-estres eredua",
+    "Nahasmendua agertzen da estresak gainditzen duenean pertsonaren zaurgarritasunak jasaten uzten duena (Zubin eta Spring, 1977)."
+   ],
+   [
+    "🛡️",
+    "Babes-faktoreak",
+    "Arazo baten probabilitatea murrizten duena: loturak, atsedena, gai sentitzea, proiektuak."
+   ],
+   [
+    "🌱",
+    "Erresilientzia",
+    "Ezbeharrak gorabehera aurrera ateratzeko gaitasuna."
+   ],
+   [
+    "🏝️",
+    "Kauaiko azterlana",
+    "Wernerrek 40 urtez jarraitu zien 698 haurri: arrisku handikoen herena aurrera atera zen, ia beti haiengan sinetsi zuen heldu bati esker."
+   ],
+   [
+    "✨",
+    "«Magia arrunta»",
+    "Masten (2001): erresilientzia baliabide arruntetatik sortzen da, ez aparteko dohainetatik."
+   ],
+   [
+    "🕯️",
+    "Dolua",
+    "Galera garrantzitsu baten aurreko erreakzio normala. Ez da nahasmendu bat."
+   ],
+   [
+    "5️⃣",
+    "Kübler-Rossen faseak",
+    "Ukapena, haserrea, negoziazioa, depresioa eta onarpena (1969). Ez dira nahitaezko ordena bat."
+   ],
+   [
+    "📝",
+    "Wordenen zereginak",
+    "Galera onartzea, mina bizitzea, pertsona hori gabeko mundura egokitzea eta, bizitzen jarraitu bitartean, harekin lotuta jarraitzea."
+   ],
+   [
+    "↔️",
+    "Prozesu duala",
+    "Doluan, galerari begiratzearen eta bizitzari begiratzearen artean oszilatzen da (Stroebe eta Schut, 1999)."
+   ],
+   [
+    "⏳",
+    "Dolu luzatua",
+    "Hilabete asko igarota ere lehen bezain bizi jarraitzen duen eta bizitzen uzten ez duen mina. Komeni da tratatzea."
+   ],
+   [
+    "🪤",
+    "Adikzioa",
+    "Kontrolatzea lortzen ez den eta kaltea gorabehera mantentzen den kontsumoa edo jokabidea."
+   ],
+   [
+    "📈",
+    "Tolerantzia",
+    "Gero eta gehiago behar da efektu bera lortzeko."
+   ],
+   [
+    "😰",
+    "Abstinentzia-sindromea",
+    "Ondoez fisikoa edo psikikoa, substantzia edo jokabidea falta denean."
+   ],
+   [
+    "🧪",
+    "Droga motak",
+    "Depresoreak (alkohola), estimulatzaileak (nikotina, kokaina) eta asaldatzaileak (kanabisa, LSD)."
+   ],
+   [
+    "🎯",
+    "Sari-zirkuitua",
+    "Atsegina dena errepikarazten digun garuneko sistema (Olds eta Milner, 1954). Drogek gehiegi aktibatzen dute."
+   ],
+   [
+    "🎰",
+    "Arrazoi aldakorra eta jokoa",
+    "Saria ezin aurreikusizko moduan iristen da: iraungitzen zailena den errefortzua. Horrela funtzionatzen dute txanpon-makinek."
+   ],
+   [
+    "🐀",
+    "Arratoien parkea",
+    "Alexander: konpainia eta lekua zuten arratoiek isolatuek baino askoz morfina gutxiago edan zuten."
+   ],
+   [
+    "🚫",
+    "Eskola-jazarpena",
+    "Olweus: kalte egiteko asmoa, errepikapena eta indar-desoreka."
+   ],
+   [
+    "👀",
+    "Rolak jazarpenean",
+    "Salmivalli (1996): erasotzailea, laguntzaileak, barre egiten dutenak, isilik geratzen direnak, defendatzaileak eta biktima."
+   ],
+   [
+    "😤",
+    "Frustrazio-erasoa",
+    "Dollard (1939): erasoa frustraziotik sortzen da."
+   ],
+   [
+    "🕊️",
+    "Sevillako Adierazpena",
+    "1986: zientifikoki okerra da indarkeria giza naturan programatuta dagoela esatea."
+   ],
+   [
+    "☎️",
+    "024",
+    "Jokabide suizidari arreta emateko linea: doakoa, konfidentziala, 24 orduz. Berehalako arriskuan, 112."
+   ],
+   [
+    "🗣️",
+    "Suizidioaz hitz egitea",
+    "Lasai galdetzeak ez du arriskua handitzen. Aipamen oro serio hartzen da."
+   ],
+   [
+    "🔥",
+    "Burnout",
+    "Lanak eragindako neke emozionala, tratu urruna eta eraginkortasunik ezaren sentsazioa (Maslach)."
+   ],
+   [
+    "🎛️",
+    "Eskakizuna eta kontrola",
+    "Karasek (1979): gehiago higatzen du asko eskatu eta erabakitzeko tarte txikia uzten duen lanak."
+   ],
+   [
+    "🧩",
+    "«Baldin…, orduan…» plana",
+    "Zerbait noiz eta non egingo den aurrez erabakitzeak hura egiteko probabilitatea handitzen du (Gollwitzer, 1999)."
    ]
   ]
  }
@@ -2657,6 +2966,350 @@ const QUIZZES = {
     ],
     "a": 1,
     "fb": "Engainua ezinbestekoa denean bakarrik onartzen da, etika-batzorde batek berrikusita eta amaieran azalpen osoa emanda."
+   }
+  ]
+ },
+ "psi-afectividad": {
+  "name": "Afektibitatea, loturak eta sexualitatea",
+  "subject": "psi",
+  "orden": 10,
+  "items": [
+   {
+    "q": "William Jamesen formularen arabera, zer bi modutan igo daiteke autoestimua?",
+    "o": [
+     "Laudorio gehiago jasoz edo bere burua gutxiago konparatuz",
+     "Gehiago lo eginez edo gutxiago ikasiz",
+     "Gehiago lortuz edo asmo gutxiago izanez",
+     "Lagun gehiago edo diru gehiago izanez"
+    ],
+    "a": 2,
+    "fb": "Autoestimua = arrakastak / asmoak: gora egiten du lorpenak handitzen badira edo eskakizunak jaisten badira."
+   },
+   {
+    "q": "Zer ondorioztatu zuen Baumeisterren eta haren lankideen berrikuspenak (2003) autoestimuari buruz?",
+    "o": [
+     "Batez ere gauzak ondo joatearen emaitza dela, ez horren kausa",
+     "Autoestimua igotzeak notak hobetzen dituela",
+     "Ez dela existitzen",
+     "Geneen mende bakarrik dagoela"
+    ],
+    "a": 0,
+    "fb": "Autoestimu handia errendimendu onaren ondoren dator, hura sortu baino gehiago. Arrazoirik gabe goraipatzeak ez du gehiago ikasarazten."
+   },
+   {
+    "q": "Egoera arrotzean, haur batek protesta egiten du ama ateratzen denean, laster lasaitzen da itzultzen denean, eta jolasten jarraitzen du. Zer atxikimendu erakusten du?",
+    "o": [
+     "Saihestzailea",
+     "Anbibalentea",
+     "Desantolatua",
+     "Segurua"
+    ],
+    "a": 3,
+    "fb": "Atxikimendu segurua duen haurrak atxikimendu-irudia oinarri segurutzat erabiltzen du: haren falta sumatzen du, harekin kontsolatzen da eta berriro hasten da esploratzen."
+   },
+   {
+    "q": "Zer proposatu zuten Hazanek eta Shaverrek 1987an?",
+    "o": [
+     "Haurtzaroko atxikimenduak helduaroko bizitza erremediorik gabe erabakitzen duela",
+     "Bikote-maitasuna ere atxikimendu-prozesu bat dela",
+     "Maitasunak hiru osagai dituela",
+     "Adiskidetasuna ateen arteko distantziaren mende dagoela"
+    ],
+    "a": 1,
+    "fb": "Helduen harremanek atxikimendu-ereduen antza dute, baina haurtzaroko atxikimendua ez da patu bat."
+   },
+   {
+    "q": "Festingerrek, Schachterrek eta Backek (1950) ikusi zuten egoitza bateko adiskidetasunak batez ere honen mende zeudela…",
+    "o": [
+     "Ideien antzekotasuna",
+     "Ateen arteko distantzia",
+     "Erakargarritasun fisikoa",
+     "Adina"
+    ],
+    "a": 1,
+    "fb": "Hurbiltasunaren efektua da: gertu ditugunekin harreman gehiago dugu, eta ezaguna zaiguna gehiago gustatzen zaigu."
+   },
+   {
+    "q": "Bikote batek hogeita hamar urte daramatza elkarrekin: dena kontatzen diote elkarri eta elkarrekin jarraitzeko erabakiari eusten diote, baina ez dute jada desiorik sentitzen. Sternbergen arabera, hau da…",
+    "o": [
+     "Maitasun erromantikoa",
+     "Maitasun funsgabea",
+     "Liluramendua",
+     "Lagun-maitasuna"
+    ],
+    "a": 3,
+    "fb": "Intimitatea eta konpromisoa, pasiorik gabe: lagun-maitasuna."
+   },
+   {
+    "q": "«Jelosia badu, maite nauelako da». Zer da esaldi hau?",
+    "o": [
+     "Maitasun erromantikoaren mito bat",
+     "Atxikimenduaren psikologiaren aurkikuntza bat",
+     "Gestalten lege bat",
+     "Sternbergek intimitateaz ematen duen definizioa"
+    ],
+    "a": 0,
+    "fb": "Jelosiak beldurra edo kontrolatzeko nahia adierazten du, ez maitasun-kopurua."
+   },
+   {
+    "q": "Nondik dator «laranja erdiaren» irudia?",
+    "o": [
+     "Frommen Maitatzearen artea liburutik",
+     "Nikomakorentzako Etika lanetik",
+     "Platonen Oturuntza laneko Aristofanesen hitzalditik",
+     "Kinsey txostenetatik"
+    ],
+    "a": 2,
+    "fb": "Aristofanesek kontatzen du gizakiak bikoitzak zirela, Zeusek erdibitu egin zituela eta erdi bakoitza berearen bila dabilela."
+   },
+   {
+    "q": "Norbaitek behin eta berriz ukatzen du egin duena («hori ez zen gertatu, asmatu egiten duzu»), bikotekideak bere memoriaz zalantza egiten duen arte. Nola deitzen zaio horri?",
+    "o": [
+     "Disonantzia kognitiboa",
+     "Gas-argia",
+     "Esposizio hutsaren efektua",
+     "Atxikimendu saihestzailea"
+    ],
+    "a": 1,
+    "fb": "Tratu txar psikologikoaren modu bat da. Izena 1938ko antzezlan batetik dator."
+   },
+   {
+    "q": "Zergatik egiten du Walkerren indarkeriaren zikloak hain zail tratu txarreko harreman bat uztea?",
+    "o": [
+     "Biktima ez delako ezertaz konturatzen",
+     "Erasoa beti arina delako",
+     "Damu-faseak dena aldatuko den itxaropena elikatzen duelako",
+     "Behin bakarrik gertatzen delako"
+    ],
+    "a": 2,
+    "fb": "Erasoaren ondoren promesak eta maitasun-keinuak datoz. Aldizkako errefortzu baten moduan funtzionatzen du."
+   },
+   {
+    "q": "Egoera hauetatik zein EZ da baliozko adostasuna?",
+    "o": [
+     "Ezer ez esatea eta aurka ez egitea",
+     "Gogoz baietz esatea",
+     "Baietz esatea, gero iritziz aldatzea eta hala esatea",
+     "Gauza bati baietz eta beste bati ezetz esatea"
+    ],
+    "a": 0,
+    "fb": "Isiltasuna edo aurka ez egitea ez dira baiezkoa. Adostasuna askea, kontzientea, zehatza eta itzulgarria da."
+   },
+   {
+    "q": "Zer alde dago sexu-orientazioaren eta genero-identitatearen artean?",
+    "o": [
+     "Bat ere ez",
+     "Orientazioa biologikoa da, eta identitatea, moda bat",
+     "Identitatea aukeratu egiten da, eta orientazioa ikasi",
+     "Orientazioa norenganako erakarpena sentitzen den da; identitatea, gizon, emakume edo beste identitate bat izatearen bizipena"
+    ],
+    "a": 3,
+    "fb": "Gauza desberdinak dira: pertsona trans bat heterosexuala, homosexuala edo bisexuala izan daiteke, pertsona cis bat bezala."
+   },
+   {
+    "q": "Zer erakutsi zuen Evelyn Hookerren azterlanak (1957)?",
+    "o": [
+     "Homosexualitatea nahasmendu bat dela",
+     "Atxikimendu segurua dela ohikoena",
+     "Adituek ez zekitela gizon homosexualak heterosexualetatik bereizten haien egokitzapen psikologikoaren arabera",
+     "Maitasunak hiru osagai dituela"
+    ],
+    "a": 2,
+    "fb": "Ez zegoen egokitzapen-alderik. Amerikako Psikiatria Elkarteak 1973an kendu zuen homosexualitatea bere eskuliburutik."
+   },
+   {
+    "q": "Gutxiengoen estresaren kontzeptuaren arabera (Meyer), LGTBI pertsonen ondoez handiagoaren arrazoia hau da…",
+    "o": [
+     "Haien orientazioa edo identitatea",
+     "Jasaten duten arbuioa eta diskriminazioa",
+     "Jaiotzetiko autoestimu falta",
+     "Droga gehiago kontsumitzea"
+    ],
+    "a": 1,
+    "fb": "Kaltea ez dakar orientazioak edo identitateak, jasotzen den tratuak baizik."
+   },
+   {
+    "q": "«Ez da emakume jaiotzen: emakume bihurtzen da». Norena da esaldia, eta zer bereizten du?",
+    "o": [
+     "Butlerrena; maitasuna eta adiskidetasuna bereizten ditu",
+     "Frommena; maitatzea eta mendean egotea bereizten ditu",
+     "Ainsworthena; atxikimendu segurua eta ez-segurua bereizten ditu",
+     "Beauvoirrena; biologikoa dena eta gizarteak emakume izateaz ulertzen duena bereizten ditu"
+    ],
+    "a": 3,
+    "fb": "Bigarren sexua (1949): emakume batengandik espero dena ez du biologiak ezartzen."
+   }
+  ]
+ },
+ "psi-vida": {
+  "name": "Psikologia bizitzan",
+  "subject": "psi",
+  "orden": 11,
+  "items": [
+   {
+    "q": "Bi anai-arrebak egoera zail bera bizi dute, eta batek bakarrik garatzen du nahasmendu bat. Nola azaltzen du hori zaurgarritasun-estres ereduak?",
+    "o": [
+     "Batek borondate-indar gutxiago du",
+     "Nahasmendua genetikoa baino ez da",
+     "Bakoitzak zaurgarritasun desberdina du, eta nahasmendua estresak zaurgarritasun hori gainditzen duenean agertzen da",
+     "Inguruneak erabakitzen du dena"
+    ],
+    "a": 2,
+    "fb": "Ez dena biologia, ez dena ingurunea: konbinazioak du garrantzia."
+   },
+   {
+    "q": "Zer zuten komunean Kauaiko azterlaneko (Werner) haur erresilienteek?",
+    "o": [
+     "Lotura estu bat, zaindu zituen eta haiengan sinetsi zuen heldu batekin gutxienez",
+     "Adimen-koziente oso altua",
+     "Familia aberatsak",
+     "Inolako ezbeharrik jasan ez izana"
+    ],
+    "a": 0,
+    "fb": "Amona bat, anaia nagusi bat, maistra bat: pertsona bakarra nahikoa zen."
+   },
+   {
+    "q": "Zer esan nahi zuen Ann Mastenek «magia arrunta» esatean?",
+    "o": [
+     "Erresilientzia dohain bakana dela",
+     "Dolua berez sendatzen dela",
+     "Drogek denak berdin harrapatzen dituztela",
+     "Erresilientzia baliabide arruntetatik sortzen dela: loturak, eskola, konfiantza"
+    ],
+    "a": 3,
+    "fb": "Ez da aparteko pertsonen kontua, eta ez datza isilik eustean."
+   },
+   {
+    "q": "Zertan oinarrituta deskribatu zituen Kübler-Rossek bere bost faseak?",
+    "o": [
+     "Doluan zeuden pertsonei egindako inkestetan",
+     "Hiltzear zeuden gaixoekin egindako elkarrizketetan",
+     "Animaliekin egindako esperimentuetan",
+     "Bere esperientzian"
+    ],
+    "a": 1,
+    "fb": "Horregatik, eta ordenan jarraitzen direnik berretsi ez delako, ez dira nahitaezko bide bat doluan dagoenarentzat."
+   },
+   {
+    "q": "Neska bati amona duela bi hilabete hil zitzaion. Arratsalde bat barrez ematen du lagunekin, eta gero errudun sentitzen da. Prozesu dualaren ereduaren arabera…",
+    "o": [
+     "Galera ukatzen ari da",
+     "Galeraren eta bizitzaren artean kulunkatzea osasungarria da",
+     "Dolua amaitu du",
+     "Dolu luzatua du"
+    ],
+    "a": 1,
+    "fb": "Stroebe eta Schut: inork ezin du denbora guztian galerari begira egon, eta ez du hala egon behar ere."
+   },
+   {
+    "q": "Esaldi hauetatik zeinek laguntzen dio gehien doluan dagoen bati?",
+    "o": [
+     "«Indartsua izan behar duzu»",
+     "«Pasatuko da»",
+     "«Bizitzaren legea da»",
+     "«Hemen nago. Etxera lagunduko dizut?»"
+    ],
+    "a": 3,
+    "fb": "Laguntzen du ondoan egoteak, entzuteak eta gauza zehatzak eskaintzeak; ez garrantzia kentzen duten esaldiek."
+   },
+   {
+    "q": "Norbaitek gero eta gehiago edan behar du efektu bera sumatzeko. Adikzioaren zer seinale da?",
+    "o": [
+     "Tolerantzia",
+     "Abstinentzia",
+     "Kontrola galtzea",
+     "Berrerortzea"
+    ],
+    "a": 0,
+    "fb": "Tolerantzia dosia handitu beharra da; abstinentzia, substantzia falta denean sortzen den ondoeza."
+   },
+   {
+    "q": "Zer droga-taldetakoa da alkohola?",
+    "o": [
+     "Estimulatzaileak",
+     "Asaldatzaileak",
+     "Depresoreak",
+     "Batekoa ere ez: ez da droga bat"
+    ],
+    "a": 2,
+    "fb": "Nerbio-sistemaren jarduera moteltzen du. Legezkoa izateak ez du kaltegabe bihurtzen."
+   },
+   {
+    "q": "Zergatik harrapatzen dute hainbeste txanpon-makinek eta apustuek?",
+    "o": [
+     "Beti irabazten delako",
+     "Saria ezusteko moduan iristen delako: arrazoi aldakorreko errefortzua",
+     "Galtzen duena zigortzen dutelako",
+     "Esposizio hutsaren efektuagatik"
+    ],
+    "a": 1,
+    "fb": "Iraungitzen zailena den errefortzu-programa da, Skinnerrekin ikusi zenuen bezala."
+   },
+   {
+    "q": "Zer iradokitzen du arratoien parkearen esperimentuak (Alexander)?",
+    "o": [
+     "Morfinak ez duela adikziorik sortzen",
+     "Arratoiek ez dutela plazerik sentitzen",
+     "Isolamenduak eta aukera faltak pisua dutela adikzioan",
+     "Adikzioa genetikoa baino ez dela"
+    ],
+    "a": 2,
+    "fb": "Konpainia eta lekua zuten arratoiek askoz gutxiago kontsumitu zuten. Errepikapen guztiek ez dute emaitza bera eman."
+   },
+   {
+    "q": "Olweusen arabera, zer hiru ezaugarrik definitzen dute eskola-jazarpena?",
+    "o": [
+     "Kalte egiteko asmoa, errepikapena eta indar-desoreka",
+     "Indarkeria fisikoa, irainak eta lapurreta",
+     "Ikasgelan, jolastokian eta sareetan gertatzea",
+     "Erasotzailea, biktima eta lekukoa"
+    ],
+    "a": 0,
+    "fb": "Berdinen arteko liskar bakan bat ez da jazarpena."
+   },
+   {
+    "q": "Zer dio Indarkeriari buruzko Sevillako Adierazpenak (1986)?",
+    "o": [
+     "Gerra saihestezina dela",
+     "Erasoa beti frustraziotik sortzen dela",
+     "Gizonak bakarrik direla indarkeriazkoak",
+     "Zientifikoki okerra dela esatea indarkeria giza naturan programatuta dagoela"
+    ],
+    "a": 3,
+    "fb": "Indarkeriarako eta lankidetzarako gaitasuna dugu; zein garatzen den ikasitakoaren mende dago neurri handian."
+   },
+   {
+    "q": "Lagun batek esaten dizu batzuetan bere buruaz beste egitea pentsatzen duela, eta inori ez kontatzeko eskatzen dizu. Zer da egokiena?",
+    "o": [
+     "Sekretua gordetzea: berak eskatu du",
+     "Gaiz aldatzea, ideiarik ez emateko",
+     "Entzutea, serio hartzea, sekretua gordeko duzula ez agintzea eta laguntza eskatzera laguntzea",
+     "Hori txorakeriak direla esatea"
+    ],
+    "a": 2,
+    "fb": "Galdetzeak eta entzuteak ez du arriskua handitzen. 024 telefonoak doan erantzuten du edozein ordutan; berehalako arriskuan, 112."
+   },
+   {
+    "q": "Karaseken arabera, zer lanek higatzen du gehien?",
+    "o": [
+     "Gutxi eskatzen duenak",
+     "Asko eskatu eta erabakitzeko tarte txikia uzten duenak",
+     "Autonomia handia ematen duenak",
+     "Taldean egiten denak"
+    ],
+    "a": 1,
+    "fb": "Eskakizun handia eta kontrol txikia. Kontrolak babestu egiten du."
+   },
+   {
+    "q": "Asmo hauetatik zeinek du betetzeko aukera gehien, Gollwitzerren arabera?",
+    "o": [
+     "«Gehiago ikasiko dut»",
+     "«Ikasturte honetan antolatuko naiz»",
+     "«Borondate-indar handiagoa izan behar dut»",
+     "«Bostak badira, orduan lau problema egiten eseriko naiz»"
+    ],
+    "a": 3,
+    "fb": "«Baldin eta…, orduan…» motako plan batek, helburu zehatz batekin, aldi bakoitzean erabaki beharra aurrezten du."
    }
   ]
  }

@@ -712,6 +712,106 @@ const EXPERIMENTOS = [
    ],
    "pensar": "Ba al dago engainua onargarri egiten duen baldintzarik? Saiatu arau orokor gisa formulatzen, eta bilatu arau hori estu jartzen duen kasu bat."
   }
+ },
+ {
+  "id": "situacion-extrana",
+  "tema": "psi-afectividad",
+  "titulo": "Egoera arrotza",
+  "quien": "Mary Ainsworth eta lankideak, Baltimore; Patterns of Attachment, 1978",
+  "cifras": [
+   [
+    "8",
+    "atal labur, hiru minutu ingurukoak"
+   ],
+   [
+    "2",
+    "banantze eta bi berrelkartze amarekin"
+   ],
+   [
+    "3",
+    "atxikimendu-eredu deskribatu"
+   ]
+  ],
+  "pregunta": "Nola beha daiteke haur txiki baten eta hura zaintzen duenaren arteko loturaren kalitatea?",
+  "montaje": "Urtebete inguruko haur bat amarekin sartzen da jostailuak dituen gela ezezagun batean. Zortzi atal laburretan, pertsona arrotz bat sartzen da, ama atera egiten da eta haurra harekin uzten du, itzuli egiten da, berriro ateratzen da eta haurra bakarrik uzten du, arrotza itzultzen da eta, azkenean, ama itzultzen da. Behatzaileek, ispilu baten atzetik, batez ere haurrak bi berrelkartzeetan zer egiten duen jasotzen dute.",
+  "resultado": "Ainsworthek hiru eredu deskribatu zituen. <strong>Atxikimendu seguruan</strong>, haren laginean ohikoena zen horretan (hiru haurretik bi inguru), haurrak protesta egiten du bakarrik geratzean, amaren bila joaten da hura itzultzean, laster lasaitzen da eta jolasean jarraitzen du. <strong>Saihestzailean</strong>, ia ez du protestarik egiten, eta ama saihestu egiten du hura itzultzean. <strong>Anbibalentean</strong>, asko larritzen da, eta ama itzultzean haren bila joaten da eta, aldi berean, baztertu egiten du.",
+  "interpretacion": "Lotura agerian uzten duena ez da haurrak zenbat negar egiten duen ama joaten denean, baizik eta nola baliatzen duen ama itzultzen denean: lasaitzeko eta berriro esploratzeko balio ote dion. Ainsworthek atxikimendu segurua hazkuntza <strong>sentiberarekin</strong> lotu zuen, hau da, haurraren seinaleak jaso eta haiei erantzuten dien hazkuntzarekin. Probari esker, Bowlbyren teoria behatu eta neurtu zitekeen zerbait bihurtu zen.",
+  "criticas": "Proba laburra eta artifiziala da, eta klase ertaineko familia estatubatuarrekin asmatu zen. Marinus van IJzendoornek eta Pieter Kroonenbergek zortzi herrialdetako azterlanak bildu zituzten 1988an: atxikimendu segurua zen ohikoena guztietan, baina beste bien proportzioa aldatu egiten zen (saihestzaile gehiago Alemanian, anbibalente gehiago Japonian eta Israelen). Horrek pentsarazten du probak hazkuntza-ohiturak ere neurtzen dituela. Jerome Kaganek eragozpen bat jarri zuen: behatutakoaren zati bat haurraren tenperamentuari zor zaio. Eta haurtzaroko atxikimenduaren eta helduaroko bizitzaren arteko jarraitutasuna neurrizkoa baino ez da.",
+  "filosofia": [
+   [
+    "fil-t2",
+    4,
+    "Natura ala kultura?: maitasuna zer den, eztabaidagai"
+   ],
+   [
+    "fil-t5",
+    11,
+    "Zaintzaren etika: zaintzen duenaren eta zaindua denaren arteko harremana"
+   ]
+  ],
+  "pensar": "Lotura ontzat zer hartzen den kultura batetik bestera aldatzen bada, nork erabakitzen du zer den ondo haztea?"
+ },
+ {
+  "id": "kauai",
+  "tema": "psi-vida",
+  "titulo": "Kauaiko haurrak",
+  "quien": "Emmy Werner eta Ruth Smith, Kauai uhartea (Hawaii), 1955etik aurrera",
+  "cifras": [
+   [
+    "698",
+    "haur, 1955ean jaioak, berrogei urtez jarraituak"
+   ],
+   [
+    "3tik 1",
+    "hainbat arrisku-faktorerekin hazten zen aldi berean"
+   ],
+   [
+    "3tik 1",
+    "haur horietatik heldu gai eta maitekor bihurtu zen"
+   ]
+  ],
+  "pregunta": "Kondenatuta al daude ezbeharren artean hazten diren haurrak?",
+  "montaje": "Luzetarako azterketa bat da: pertsona berberei jarraitzen die denboran zehar. Taldeak 1955ean uhartean jaiotako haur guztiak aztertu zituen, eta berriro ebaluatu zituen urtebete, bi, hamar, hemezortzi, hogeita hamabi eta berrogei urte zituztenean, elkarrizketen, mediku- eta eskola-txostenen eta erregistro publikoen bidez. Arreta berezia jarri zien bi urte bete aurretik lau arrisku-faktore edo gehiago pilatzen zituztenei: pobrezia, erditzeko konplikazioak, gatazkan zeuden familiak, alkoholismoa edo gaixotasun mentala zuten gurasoak.",
+  "resultado": "Arrisku handiko hiru haurretik bik arazo larriak izan zituzten hemezortzi urte bete aurretik: ikaskuntzakoak, jokabidekoak edo osasun mentalekoak. Baina beste herena ondo hazi zen: ikasi egin zuen, lan egin zuen, harreman egonkorrak sortu zituen. Eta nerabezaroan arazoak izan zituztenetako asko suspertuta zeuden hogeita hamar edo berrogei urterako.",
+  "interpretacion": "Wernerrek aurrera atera zirenak zerk bereizten zituen bilatu zuen. <strong>Babes-faktoreak</strong> aurkitu zituen hiru mailatan: haurrarengan (tenperamentu soziagarria, gai sentitzea), familian (lotura estua gutxienez heldu egonkor batekin, askotan aita edo ama ez zena) eta komunitatean (irakasle bat, auzokide bat, talde bat). Arriskua ez da patua: kalte egiten duenaren eta babesten duenaren arteko balantzeak du garrantzia.",
+  "criticas": "Uharte bakarra eta belaunaldi bakarra da; beraz, zuhur jokatu behar da orokortzean. Mota honetako azterlanek erakusten dute zer doan aurrera ateratzearekin batera, baina ez dute frogatzen hori haren kausa denik. Eta «erresilientzia» hitza erantzukizun osoa pertsonaren gain jartzeko erabili da gerora, nahiz eta azterlanak berak erakusten duen neurri handian pertsonak inguruan dituen laguntzen araberakoa dela.",
+  "filosofia": [
+   [
+    "fil-t2",
+    8,
+    "Existentziaren zentzua: Frankl eta bizitzeko zergati bat"
+   ],
+   [
+    "fil-t5",
+    2,
+    "Askatasuna, moralaren baldintza"
+   ]
+  ],
+  "pensar": "Aurrera ateratzea hainbeste badago norbait ondoan izatearen mende, merituaren zer zati da aurrera ateratzen denarena? Eta zer zor dio gizarteak inor izan ez zuenari?"
+ },
+ {
+  "id": "parque-ratas",
+  "tema": "psi-vida",
+  "titulo": "Arratoien parkea",
+  "quien": "Bruce Alexander eta lankideak, Simon Fraser Unibertsitatea (Kanada), 1978-1981",
+  "pregunta": "Drogak berez sortzen al du mendekotasuna, ala nola bizi garen araberakoa da?",
+  "montaje": "Esperimentu klasikoetan, kaiola txiki batean bakarrik zegoen arratoi batek droga bat har zezakeen palanka bat sakatuta, eta etengabe hartzen zuen. Alexanderrek susmatu zuen kaiolak zerikusia zuela horretan. Esparru zabal bat eraiki zuen, zerrautsarekin, gurpilekin, gordelekuekin eta bi sexuetako hamasei-hogei arratoirekin: «arratoien parkea». Morfinadun ura zenbat edaten zuten alderatu zuen —ura gozatuta zegoen, zapore mingotsa estaltzeko—: parkeko arratoiek, batetik, eta kaiola arruntetan bakarrik bizi zirenek, bestetik.",
+  "resultado": "Arratoi isolatuek parkekoek baino askoz morfinadun ur gehiago edan zuten; parkekoek ia beti ur hutsa nahiago izan zuten. Asteak morfina hartzera behartuta zeramatzaten arratoiek ere kontsumoa murriztu zuten parkera igarotzean.",
+  "interpretacion": "Alexanderren ustez, adikzioa ez da substantziaren kimikarekin bakarrik azaltzen: isolamenduak, asperdurak eta aukera faltak kontsumitzera bultzatzen dute. Garai bereko datu batek norabide horretara jotzen du: Lee Robinsen azterlanen arabera, soldadu estatubatuar askok heroina kontsumitu zuten Vietnamgo gerran, eta gehien-gehienek utzi egin zuten etxera itzultzean.",
+  "criticas": "Aldizkari nagusiek atzera bota zuten azterlana, eta hura errepikatzeko saio guztiek ez dute emaitza bera eman: baten batean ez zen alderik izan taldeen artean. Baliteke morfinaren zaporeak eta arratoien leinuak eragina izatea. Gaur egun bertsio neurritsu bat onartzen da: inguruneak pisua du, baina substantziak ere bai, eta droga batzuek mendekotasuna sortzen dute ondo bizi arren. Esperimentua askotan kontatu da haren datuek ahalbidetzen dutena baino ziurtasun handiagoz.",
+  "filosofia": [
+   [
+    "fil-t5",
+    4,
+    "Etika material handiak: Aristotelesen borondate ahulekoa, komeni zaiona jakin eta egiten ez duena"
+   ],
+   [
+    "fil-t5",
+    2,
+    "Askatasuna, moralaren baldintza"
+   ]
+  ],
+  "pensar": "Inguruneak hainbesteko pisua badu adikzioan, ba al du zentzurik oraindik kontsumitzen duena zigortzeak? Zer aldatuko litzateke osasun- eta bakardade-arazo gisa tratatuko balitz?"
  }
 ];
 const CASOS_CLINICOS = [
@@ -1238,6 +1338,190 @@ const CASOS_CLINICOS = [
    ]
   ],
   "rotulo": "Kasu simulatua"
+ },
+ {
+  "id": "contrasenas",
+  "tema": "psi-afectividad",
+  "titulo": "Pasahitzak",
+  "resumen": "Ikasgelarako idatzitako kasua; ez dagokio benetako inori. 17 urteko neska batek zortzi hilabete daramatza bikotekidearekin. Lagunek diote ia ez dutela ikusten.",
+  "hechos": [
+   "Hasieran mutilak une oro idazten zion, eta neskari maitasunaren froga iruditzen zitzaion.",
+   "Pasahitzak eskatu zizkion, «ezkutatzeko ezer ez duenak eman egiten dituelako». Neskak eman egin zizkion.",
+   "Mutila haserretu egiten da neskak erantzuten luze jotzen badu edo lagunekin geratzen bada; gero negar egiten du, barkamena eskatzen du eta opari bat egiten dio.",
+   "Neskak eskubaloi-taldea utzi du, mutilari ez zitzaiolako gustatzen asteburuetan bidaiatzea.",
+   "Lagun batek hori ez dela normala esaten dionean, honela erantzuten du: «Asko maite nau, eta ondo dagoenean onena da».",
+   "Azkenaldian bere buruaz zalantza egiten du: mutilak esaten dio gehiegi puzten dituela gauzak eta eztabaidak asmatu egiten dituela."
+  ],
+  "preguntas": [
+   [
+    "Kalte egiten duen harreman baten zer alarma-seinale ageri dira?",
+    "Mugikorraren eta pasahitzen kontrola, lagunengandik isolatzea, zaletasun bat uztea, mutilaren haserreen errudun sentiaraztea eta bere memoriaz zalantza eginaraztea (gas-argia)."
+   ],
+   [
+    "Maitasun erromantikoaren zer mitok eusten diote egoerari?",
+    "Jelosia eta kontrola maitasunaren froga gisa, erabateko emana («maite duenak dena ematen du») eta maitasunak dena ahal duela eta mutila aldatuko dela dioen ideia."
+   ],
+   [
+    "Walkerren zikloaren zer fase antzematen dira, eta zergatik lotzen dute?",
+    "Tentsioa, leherketa (haserrea) eta damua, opariekin. Damuak itxaropena elikatzen du, eta aldizkako errefortzu gisa jokatzen du: «ondo dagoenean onena da»."
+   ],
+   [
+    "Zer egin dezake lagun batek?",
+    "Ez epaitu eta ez behartu aukeratzera, haren ondoan jarraitu, argi esan zer ikusten duen eta zerk kezkatzen duen, eta animatu konfiantzazko pertsona heldu batekin edo laguntza-zerbitzu batekin hitz egitera. Harengandik urrunduz are gehiago isolatzea da gutxien laguntzen duena."
+   ]
+  ],
+  "pensar": "Neskak pasahitzak eman zituen, hala nahi izan zuelako. Erabaki askea izan al zen? Zer gertatu beharko litzateke askea izateko?",
+  "filosofia": [
+   [
+    "fil-t5",
+    5,
+    "Kanten etika formala: pertsona helburu gisa tratatzea, eta inoiz ez soilik bitarteko gisa"
+   ],
+   [
+    "fil-t6",
+    12,
+    "Feminismoa eta genero-ikuspegia"
+   ]
+  ],
+  "rotulo": "Kasu simulatua"
+ },
+ {
+  "id": "escaparate",
+  "tema": "psi-afectividad",
+  "titulo": "Erakusleihoa",
+  "resumen": "Ikasgelarako idatzitako kasua; ez dagokio benetako inori. 16 urteko mutil batek nota onak ateratzen ditu eta ondo jokatzen du saskibaloian, baina «ezertarako ez duela balio» dio.",
+  "hechos": [
+   "Egunean hiru ordu inguru ematen ditu bere adineko mutilen profilei begira: gimnasioko gorputzak, bidaiak eta jarraitzaile asko.",
+   "Bere argazkiak ezabatu egiten ditu ordubetean «atsegin dut» kopuru jakin batera iristen ez badira.",
+   "8 bat ateratzen duenean, 9 bat nork atera duen pentsatzen du.",
+   "Jaurtiketa erabakigarri bat huts egiten badu, bere buruari esaten dio: «Ezgauza bat naiz, beti hondatzen dut dena».",
+   "Gurasoek behin eta berriz esaten diote denean bikaina dela. Berari faltsua iruditzen zaio."
+  ],
+  "preguntas": [
+   [
+    "Bereizi kasuan autokontzeptua eta autoestimua.",
+    "Haren autokontzeptua nahiko zehatza izan liteke (ikasle ona, jokalari ona); huts egiten duena balorazioa da: gogor epaitzen du bere burua, lorpenak izan arren."
+   ],
+   [
+    "Aplikatu Jamesen formula.",
+    "Arrakasta handiak ditu, baina haren asmoak handiagoak dira (denean onena izatea, denen gustukoa izatea); beraz, zatidura txikia ateratzen da."
+   ],
+   [
+    "Zer zeregin du konparazio sozialak?",
+    "Gorantz konparatzen du bere burua, eta erakusleihoekin: besteen unerik onenak, aukeratuak eta ukituak, bere bizitza osoaren aurrean."
+   ],
+   [
+    "Zergatik ez dute funtzionatzen gurasoen laudorioek? Zerk lagun lezake gehiago?",
+    "Laudorio orokorrek eta arrazoirik gabekoek ez dute autoestimua aldatzen (Baumeister). Gehiago laguntzen du asmoak helburu zehatzetara jaisteak, konparazioa murrizteak eta bere burua jaurtiketa bat huts egiten duen lagun bat tratatuko lukeen bezala tratatzeak (autoerrukia)."
+   ]
+  ],
+  "pensar": "Estoikoek zioten besteek pentsatzen dutena ez dagoela gure esku. Utz al dakioke besteen onespena behar izateari, ala sozialegiak gara horretarako?",
+  "filosofia": [
+   [
+    "fil-helenismo",
+    1,
+    "Eskola helenistikoak: gure esku dagoena"
+   ],
+   [
+    "hf-siglo21",
+    3,
+    "Boterea, informazioa eta errendimendua: Byung-Chul Han"
+   ]
+  ],
+  "rotulo": "Kasu simulatua"
+ },
+ {
+  "id": "domingos",
+  "tema": "psi-vida",
+  "titulo": "Igandeak",
+  "resumen": "Ikasgelarako idatzitako kasua; ez dagokio benetako inori. 17 urteko mutil bati duela hiru hilabete hil zitzaion aitona; harekin bazkaltzen zuen igandero.",
+  "hechos": [
+   "Lehen asteetan ez zuen negarrik egin, eta bere bizitzarekin jarraitu zuen. Amak pentsatu zuen «ez ziola eragin».",
+   "Orain, egun batzuetan barre egiten du lagunekin eta, etxera itzultzean, errudun sentitzen da barre egin izanagatik.",
+   "Igandeetan suminkor egoten da, eta edozergatik eztabaidatzen du.",
+   "Irakurri du doluak bost fase dituela, eta kezkatuta dago «gaizki egiten ari ote den», ez baititu faseak ordenan antzematen.",
+   "Eskolara joaten da, normal lo egiten eta jaten du, eta entrenatzen jarraitzen du.",
+   "Lagun batek esan zion: «Tira, oso zaharra zen, bizitzaren legea da». Harrezkero ez dio gaiaz berriro hitz egin."
+  ],
+  "preguntas": [
+   [
+    "Gaizki egiten ari al da dolua, faseei ez jarraitzeagatik?",
+    "Ez. Kübler-Rossen faseek erreakzio posibleak deskribatzen dituzte, ez nahitaezko ordena bat, eta gaixo terminalekin formulatu ziren, ez doluan zeuden pertsonekin."
+   ],
+   [
+    "Nola azaltzen du prozesu dualaren ereduak egun batean barre egitea eta beste batean lur jota egotea?",
+    "Galerari begiratzearen eta bizitzari begiratzearen arteko oszilazio osasuntsu gisa. Barre egitea ez da ahaztea, ezta traizio egitea ere."
+   ],
+   [
+    "Ba al da dolu luzatu batean pentsarazten duen ezer?",
+    "Ez: hiru hilabete igaro dira, mina joan eta etorri dabil, eta eguneroko bizitzari eusten dio. Bestelakoa litzateke, hilabete asko igarota, minak lehen bezain bizi jarraituko balu eta bizitzea eragotziko balio."
+   ],
+   [
+    "Zerk huts egin zuen lagunaren esaldian, eta zerk lagunduko zukeen gehiago?",
+    "Galerari garrantzia kendu zion, eta elkarrizketa itxi zuen. Gehiago laguntzen du aitonaz galdetzeak, entzuteak eta ondoan egoteak: «Nolakoak ziren igande haiek?»."
+   ]
+  ],
+  "pensar": "Epikurok zioen heriotza ez dela ezer guretzat, hura dagoenean gu jada ez gaudelako. Kontsolatzen al du horrek beste pertsona bat galtzen duena?",
+  "filosofia": [
+   [
+    "hf-helenismo",
+    3,
+    "Epikureismoa: heriotzari beldurrik ez izatea"
+   ],
+   [
+    "hf-existencialismo",
+    0,
+    "Heidegger: heriotzarako-izatea"
+   ]
+  ],
+  "rotulo": "Kasu simulatua"
+ },
+ {
+  "id": "combinada",
+  "tema": "psi-vida",
+  "titulo": "Apustu konbinatua",
+  "resumen": "Ikasgelarako idatzitako kasua; ez dagokio benetako inori. 18 urteko gazte bat futbol-partidetan apustu egiten hasi zen lagunekin, «emozioa emateko».",
+  "hechos": [
+   "Hasieran bizpahiru euro jokatzen zituen asteburuan. Orain ia egunero egiten du apustu, eta diru gehiagorekin, gutxirekin «ez duelako ezer sentitzen».",
+   "Bigarren hilabetean 300 euroko apustu konbinatu bat irabazi zuen, eta sarritan kontatzen du.",
+   "Galtzen duenean, berriro egiten du apustu, galdutakoa berreskuratzeko.",
+   "Lagun bati dirua eskatu dio, eta etxean gezurra esan du zertarako zen galdetuta.",
+   "Hiru aldiz hartu du uzteko erabakia. Gehienez hamar egun iraun du, eta egun horietan urduri eta umore txarrez egon zen.",
+   "Arazorik ez duela dio, «ez delako droga bat bezalakoa».",
+   "Aplikazioak bonuak dakartzaten abisuak bidaltzen dizkio egun batzuk sartu gabe daramatzanean."
+  ],
+  "preguntas": [
+   [
+    "Adikzioaren zer seinale ageri dira?",
+    "Tolerantzia (gehiago jokatu behar du gauza bera sentitzeko), abstinentzia (urduritasuna eta umore txarra uztean), kontrola galtzea (huts egindako saioak) eta kaltea gorabehera jarraitzea (zorrak, gezurrak)."
+   ],
+   [
+    "Zer errefortzu-programak eusten dio jokabideari, eta zer zeregin izan zuen 300 euroko sariak?",
+    "Arrazoi aldakorreko errefortzua: saria ezin aurreikusizko moduan iristen da, eta hori da iraungitzen zailena. Hasierako sari handi batek arrasto oso sakona uzten du: irabazia gogoratzen du, eta galerak ahazten ditu."
+   ],
+   [
+    "«Ez da droga bat bezalakoa». Zer erantzungo zenioke?",
+    "Diru-jokoa adikzio-nahasmenduen artean ageri da diagnostiko-eskuliburuetan: sari-zirkuitu bera aktibatzen du. Jokabide batek ere sor dezake mendekotasuna."
+   ],
+   [
+    "Arazoaren zer zati ez dago haren borondate-indarraren mende?",
+    "Aplikazioaren diseinua: abisuak, bonuak, berehalako sarbidea edozein ordutan. Horregatik laguntzen du egoera aldatzeak (aplikazioa ezabatzea, autobazterketa eskatzea, dirua beste pertsona batek kontrolatzea) eta laguntza espezializatua eskatzeak."
+   ]
+  ],
+  "pensar": "Enpresak gehiago irabazten du gazteak zenbat eta kontrol gutxiago izan. Norena da erantzukizuna: apustu egiten duenarena, ala gelditu ezin izateko moduan aplikazioa diseinatzen duenarena?",
+  "filosofia": [
+   [
+    "fil-t5",
+    4,
+    "Etika material handiak: Aristotelesen borondate ahulekoa"
+   ],
+   [
+    "fil-t5",
+    2,
+    "Askatasuna, moralaren baldintza"
+   ]
+  ],
+  "rotulo": "Kasu simulatua"
  }
 ];
 const PUENTES_PSI_DATOS = {
@@ -1618,6 +1902,100 @@ const PUENTES_PSI_DATOS = {
    "sec": 0,
    "txt": "«Sapere aude»: Kantek nork bere kabuz pentsatzera ausartzeko eskatzen du. Asch-ek erakusten du zein zaila den hori, denek kontrakoa diotenean."
   }
+ ],
+ "psi-afectividad": [
+  {
+   "k": "fil-t5",
+   "sec": 4,
+   "txt": "1. mailan adiskidetasuna ikasi zenuen Aristotelesen arabera: haren hiru motak, eta zergatik «lagunik gabe inork ez lukeen bizitzea aukeratuko»."
+  },
+  {
+   "k": "fil-t2",
+   "sec": 4,
+   "txt": "Maitasuna zer den, eztabaidagai: eboluzioaren mekanismo bat, soziobiologiaren arabera, edo gizaki egin gintuena, Maturanaren arabera."
+  },
+  {
+   "k": "fil-t6",
+   "sec": 12,
+   "txt": "Feminismoa eta genero-ikuspegia: feminismoaren olatuak, Wollstonecraftengandik Butlerrenganaino."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 5,
+   "txt": "Kant: pertsona beti helburu gisa tratatzea, eta inoiz ez soilik bitarteko gisa. Hori da adostasunaren oinarri etikoa."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 11,
+   "txt": "Zaintzaren etika: morala harremanetatik abiatuta pentsatzea, eta ez arauetatik bakarrik."
+  },
+  {
+   "k": "hf-platon",
+   "sec": 3,
+   "txt": "Maitasuna (eros) Oturuntza lanean: ez dugunaren desioa, gorputz ederretik Edertasunera igotzen dena."
+  },
+  {
+   "k": "hf-beauvoir",
+   "sec": 1,
+   "txt": "Simone de Beauvoir eta «Ez da emakume jaiotzen: emakume bihurtzen da», bere testuinguruarekin eta argudioekin."
+  },
+  {
+   "k": "hf-beauvoir",
+   "sec": 0,
+   "txt": "Judith Butler: generoa arauak errepikatuz egiten den zerbait da, eta ez norbera den zerbait."
+  },
+  {
+   "k": "hf-siglo21",
+   "sec": 5,
+   "txt": "Generoa, gorputza eta gizarte-arauen eraikuntza gaur egungo eztabaidan."
+  }
+ ],
+ "psi-vida": [
+  {
+   "k": "fil-t2",
+   "sec": 8,
+   "txt": "Existentziaren zentzua: Frankl eta zentzuaren nahimena, eta Camus absurduaren aurrean. Filosofiak bere buruari galdetzen dio bizitzak bizitzea merezi ote duen, eta erantzun egiten du."
+  },
+  {
+   "k": "fil-helenismo",
+   "sec": 1,
+   "txt": "Eskola helenistikoak terapia gisa: nola lortu arimaren bakea eta nola galdu heriotzaren beldurra."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 4,
+   "txt": "Aristotelesen borondate ahulekoa: onena zer den jakitea eta ez egitea. Hori da adikzioaren atzean dagoen galdera filosofikoa."
+  },
+  {
+   "k": "fil-t6",
+   "sec": 2,
+   "txt": "Berez al gara bortitzak? Hobbes eta Rousseau, aurrez aurre."
+  },
+  {
+   "k": "hf-helenismo",
+   "sec": 2,
+   "txt": "Estoizismoa: gure esku dagoena eta ez dagoena bereiztea."
+  },
+  {
+   "k": "hf-helenismo",
+   "sec": 3,
+   "txt": "Epikuro eta heriotzaren beldurra: «gu gaudenean, hura ez dago»."
+  },
+  {
+   "k": "hf-existencialismo",
+   "sec": 0,
+   "txt": "Heidegger: heriotzarako-izatea, edo nola aldatzen duen bizitzeko modua hilkorra zarela jakiteak."
+  },
+  {
+   "k": "hf-existencialismo",
+   "sec": 0,
+   "txt": "Camus: absurdua eta matxinada. Haren erantzuna bizitzea da."
+  },
+  {
+   "k": "hf-siglo21",
+   "sec": 3,
+   "txt": "Byung-Chul Han eta errendimenduaren gizartea: nekearen eta burnoutaren atzean dagoen filosofia."
+  }
  ]
 };
 const PSI_EXTERNOS_DATOS = {
@@ -1906,7 +2284,7 @@ const PSI_EXTERNOS_DATOS = {
  "hf-existencialismo/0": {
   "subject": "hf",
   "tema": "Existentzialismoa",
-  "sec": "Sartre",
+  "sec": "",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-existencialismo"
  },
  "fil-conciencia-espejo/4": {
@@ -1939,17 +2317,65 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Adingabetasunetik espazio publikora",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-ilustracion"
  },
- "fil-t2/5": {
-  "subject": "fil",
-  "tema": "Zer da gizakia?",
-  "sec": "Kultura, identitatea eta aniztasuna",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/5"
- },
  "fil-t6/12": {
   "subject": "fil",
   "tema": "Bizitza gizartean (Filosofia politikoa)",
   "sec": "Feminismoa eta genero-ikuspegia",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t6/12"
+ },
+ "fil-t5/5": {
+  "subject": "fil",
+  "tema": "Etikaren galderak",
+  "sec": "Kanten etika formala",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t5/5"
+ },
+ "fil-t5/11": {
+  "subject": "fil",
+  "tema": "Etikaren galderak",
+  "sec": "Zaintzaren etika eta etika aplikatua gaur",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t5/11"
+ },
+ "hf-beauvoir/1": {
+  "subject": "hf",
+  "tema": "Feminismo garaikidea: Simone de Beauvoir",
+  "sec": "Simone de Beauvoir",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir/1"
+ },
+ "hf-beauvoir/0": {
+  "subject": "hf",
+  "tema": "Feminismo garaikidea: Simone de Beauvoir",
+  "sec": "Judith Butler: generoaren performatibitatea",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir"
+ },
+ "hf-siglo21/5": {
+  "subject": "hf",
+  "tema": "XXI. Erronkak",
+  "sec": "Generoa, gorputza eta arau sozialen eraikuntza",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-siglo21/5"
+ },
+ "fil-t6/2": {
+  "subject": "fil",
+  "tema": "Bizitza gizartean (Filosofia politikoa)",
+  "sec": "Zergatik existitzen da Estatua? Natura ala ituna",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t6/2"
+ },
+ "hf-helenismo/3": {
+  "subject": "hf",
+  "tema": "Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa",
+  "sec": "Epikureismoa: plazera eta minaren eza",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-helenismo/3"
+ },
+ "hf-siglo21/3": {
+  "subject": "hf",
+  "tema": "XXI. Erronkak",
+  "sec": "Boterea, informazioa eta errendimendua",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-siglo21/3"
+ },
+ "fil-t2/5": {
+  "subject": "fil",
+  "tema": "Zer da gizakia?",
+  "sec": "Kultura, identitatea eta aniztasuna",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/5"
  },
  "fil-conciencia-espejo/5": {
   "subject": "fil",
@@ -1969,23 +2395,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Antropologia: gizakia, naturaren zati",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-spinoza-sistema/7"
  },
- "fil-t5/5": {
-  "subject": "fil",
-  "tema": "Etikaren galderak",
-  "sec": "Kanten etika formala",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t5/5"
- },
  "hf-etica/3": {
   "subject": "hf",
   "tema": "Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia",
   "sec": "Aristoteles: eudaimonia ongi goren gisa",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-etica/3"
- },
- "fil-t5/11": {
-  "subject": "fil",
-  "tema": "Etikaren galderak",
-  "sec": "Zaintzaren etika eta etika aplikatua gaur",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t5/11"
  },
  "hf-kant/0": {
   "subject": "hf",
