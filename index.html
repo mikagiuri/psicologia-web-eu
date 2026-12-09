@@ -42,6 +42,7 @@
       <div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Ikasi</span><div class="navmenu"><button data-view="teoria" aria-current="true">Teoria</button><button data-view="tarjetas">Txartelak</button></div></div><div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Praktikatu</span><div class="navmenu"><button data-view="cuestionarios">Galdetegiak</button><button data-view="retos">Erronka</button></div></div><div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Ikertu</span><div class="navmenu"><button data-view="experimentos">Esperimentuak</button><button data-view="casos_clinicos">Kasu klinikoak</button></div></div>
     </nav>
     <button class="navtoggle" id="navtoggle" aria-label="Ireki atalen menua" aria-expanded="false">☰</button>
+    <button class="theme" id="helpbtn" title="Nola erabili webgunea" aria-label="Nola erabili webgunea">?</button>
     <details class="langmenu" id="langmenu"><summary class="theme langbtn" title="Hizkuntza" aria-label="Hizkuntza">🌐</summary><div class="langlist"><a href="https://mikagiuri.github.io/psicologia-web/" hreflang="es" lang="es" onclick="this.href=this.href.split('#')[0]+location.hash">Castellano</a><a href="https://mikagiuri.github.io/psicologia-web-eu/" hreflang="eu" lang="eu" aria-current="true" onclick="this.href=this.href.split('#')[0]+location.hash">Euskara</a></div></details>
     <button class="theme" id="theme" title="Aldatu itxura (argia/iluna)" aria-label="Aldatu itxura (argia/iluna)">◐</button>
     <button class="theme" id="a11ybtn" title="Irakurketa: entzun, letra eta tartea" aria-label="Irakurketa: entzun, letra eta tartea" aria-expanded="false" aria-controls="a11ypanel">Aa</button>
@@ -104,6 +105,7 @@
 
 <main class="wrap" id="contenido">
   <section class="view" id="psi"></section>
+  <section class="view" id="guia"></section>
   <section class="view" id="teoria">
     <div class="filterbar" id="theoryfilter" role="group" aria-label="Iragazi gaiak"></div>
     <div class="chips" id="theorychips" role="group" aria-label="Aukeratu gaia"></div>
@@ -219,6 +221,7 @@
 <script src="js/puentes_psicologia.js"></script>
 <script src="js/experimentos.js"></script>
 <script src="js/casos_clinicos.js"></script>
+<script src="js/psicologia_guia.js"></script>
 <script src="js/compacto.js"></script>
 <script src="js/nav_toc.js"></script>
 <script>
