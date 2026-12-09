@@ -1024,7 +1024,7 @@ const DECKS = {
    [
     "🎢",
     "Nahasmendu bipolarra",
-    "Depresio-aldiak eta mania-aldiak (euforia, lo gutxi, arrisku-jokabideak) txandakatzen dira, eta egunak edo asteak irauten dute."
+    "Depresio-aldiak eta mania-aldiak (euforia, lo gutxi, arrisku-jokabideak) txandakatzen dira, eta asteak irauten dute, batzuetan hilabeteak."
    ]
   ]
  },
@@ -1390,7 +1390,7 @@ const DECKS = {
    [
     "🕊️",
     "Sevillako Adierazpena",
-    "1986: zientifikoki okerra da indarkeria giza naturan programatuta dagoela esatea."
+    "1986: ez du oinarri zientifikorik indarkeria giza naturan programatuta dagoela esateak."
    ],
    [
     "☎️",
@@ -2988,7 +2988,7 @@ const QUIZZES = {
    {
     "q": "Zer ondorioztatu zuen Baumeisterren eta haren lankideen berrikuspenak (2003) autoestimuari buruz?",
     "o": [
-     "Batez ere gauzak ondo joatearen emaitza dela, ez horren kausa",
+     "Neurri batean gauzak ondo joatearen emaitza dela, horren kausa baino gehiago",
      "Autoestimua igotzeak notak hobetzen dituela",
      "Ez dela existitzen",
      "Geneen mende bakarrik dagoela"
@@ -3115,7 +3115,7 @@ const QUIZZES = {
      "Maitasunak hiru osagai dituela"
     ],
     "a": 2,
-    "fb": "Ez zegoen egokitzapen-alderik. Amerikako Psikiatria Elkarteak 1973an kendu zuen homosexualitatea bere eskuliburutik."
+    "fb": "Ez zegoen egokitzapen-alderik. Amerikako Psikiatria Elkarteak 1973an erabaki zuen homosexualitatea bere eskuliburutik kentzea."
    },
    {
     "q": "Gutxiengoen estresaren kontzeptuaren arabera (Meyer), LGTBI pertsonen ondoez handiagoaren arrazoia hau da…",
@@ -3273,7 +3273,7 @@ const QUIZZES = {
      "Gerra saihestezina dela",
      "Erasoa beti frustraziotik sortzen dela",
      "Gizonak bakarrik direla indarkeriazkoak",
-     "Zientifikoki okerra dela esatea indarkeria giza naturan programatuta dagoela"
+     "Ez duela oinarri zientifikorik indarkeria giza naturan programatuta dagoela esateak"
     ],
     "a": 3,
     "fb": "Indarkeriarako eta lankidetzarako gaitasuna dugu; zein garatzen den ikasitakoaren mende dago neurri handian."

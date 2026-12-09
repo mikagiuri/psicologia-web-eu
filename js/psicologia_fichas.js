@@ -796,9 +796,9 @@ const EXPERIMENTOS = [
   "quien": "Bruce Alexander eta lankideak, Simon Fraser Unibertsitatea (Kanada), 1978-1981",
   "pregunta": "Drogak berez sortzen al du mendekotasuna, ala nola bizi garen araberakoa da?",
   "montaje": "Esperimentu klasikoetan, kaiola txiki batean bakarrik zegoen arratoi batek droga bat har zezakeen palanka bat sakatuta, eta etengabe hartzen zuen. Alexanderrek susmatu zuen kaiolak zerikusia zuela horretan. Esparru zabal bat eraiki zuen, zerrautsarekin, gurpilekin, gordelekuekin eta bi sexuetako hamasei-hogei arratoirekin: «arratoien parkea». Morfinadun ura zenbat edaten zuten alderatu zuen —ura gozatuta zegoen, zapore mingotsa estaltzeko—: parkeko arratoiek, batetik, eta kaiola arruntetan bakarrik bizi zirenek, bestetik.",
-  "resultado": "Arratoi isolatuek parkekoek baino askoz morfinadun ur gehiago edan zuten; parkekoek ia beti ur hutsa nahiago izan zuten. Asteak morfina hartzera behartuta zeramatzaten arratoiek ere kontsumoa murriztu zuten parkera igarotzean.",
-  "interpretacion": "Alexanderren ustez, adikzioa ez da substantziaren kimikarekin bakarrik azaltzen: isolamenduak, asperdurak eta aukera faltak kontsumitzera bultzatzen dute. Garai bereko datu batek norabide horretara jotzen du: Lee Robinsen azterlanen arabera, soldadu estatubatuar askok heroina kontsumitu zuten Vietnamgo gerran, eta gehien-gehienek utzi egin zuten etxera itzultzean.",
-  "criticas": "Aldizkari nagusiek atzera bota zuten azterlana, eta hura errepikatzeko saio guztiek ez dute emaitza bera eman: baten batean ez zen alderik izan taldeen artean. Baliteke morfinaren zaporeak eta arratoien leinuak eragina izatea. Gaur egun bertsio neurritsu bat onartzen da: inguruneak pisua du, baina substantziak ere bai, eta droga batzuek mendekotasuna sortzen dute ondo bizi arren. Esperimentua askotan kontatu da haren datuek ahalbidetzen dutena baino ziurtasun handiagoz.",
+  "resultado": "Arratoi isolatuek parkekoek baino askoz morfinadun ur gehiago edan zuten; parkekoek ia beti ur hutsa nahiago izan zuten. Morfina edari bakar gisa 57 egunez izan ondoren ere, parkeko arratoiek batez ere ur hutsa aukeratu zuten, aukeratzeko modua izan zutenean.",
+  "interpretacion": "Alexanderren ustez, adikzioa ez da substantziaren kimikarekin bakarrik azaltzen: isolamenduak, asperdurak eta aukera faltak kontsumitzera bultzatzen dute. Garai bereko datu batek norabide horretara jotzen du: Lee Robinsen azterlanen arabera, soldadu estatubatuar askok heroina kontsumitu zuten Vietnamgo gerran, eta gehien-gehienak ez ziren berriro adikzioan erori etxera itzultzean.",
+  "criticas": "Aldizkari nagusiek atzera bota zuten azterlana, eta hura errepikatzeko saio guztiek ez dute emaitza bera eman: baten batean ez zen alderik izan taldeen artean. Baliteke arratoien leinuak eragina izatea. Gaur egun bertsio neurritsu bat onartzen da: inguruneak pisua du, baina substantziak ere bai, eta droga batzuek mendekotasuna sortzen dute ondo bizi arren. Esperimentua askotan kontatu da haren datuek ahalbidetzen dutena baino ziurtasun handiagoz.",
   "filosofia": [
    [
     "fil-t5",
@@ -1446,7 +1446,7 @@ const CASOS_CLINICOS = [
   "preguntas": [
    [
     "Gaizki egiten ari al da dolua, faseei ez jarraitzeagatik?",
-    "Ez. Kübler-Rossen faseek erreakzio posibleak deskribatzen dituzte, ez nahitaezko ordena bat, eta gaixo terminalekin formulatu ziren, ez doluan zeuden pertsonekin."
+    "Ez. Kübler-Rossen faseek erreakzio posibleak deskribatzen dituzte, ez nahitaezko ordena bat, eta gaixo terminalei egindako elkarrizketetatik abiatuta formulatu ziren."
    ],
    [
     "Nola azaltzen du prozesu dualaren ereduak egun batean barre egitea eta beste batean lur jota egotea?",
