@@ -1193,7 +1193,7 @@ const DECKS = {
    [
     "🏝️",
     "Oinarri segurua",
-    "Atxikimendu-figura, haurra esploratzera ausartzeko abiapuntua (Bowlby)."
+    "Atxikimendu-figura, haurra esploratzera ausartzeko abiapuntua (Ainsworth eta Bowlby)."
    ],
    [
     "🚪",
