@@ -646,7 +646,7 @@ const EXPERIMENTOS = [
   "filosofia": [
    [
     "hf-ilustracion",
-    0,
+    1,
     "«Sapere aude»: ausartu zeure kabuz pentsatzera"
    ],
    [
@@ -1333,7 +1333,7 @@ const CASOS_CLINICOS = [
    ],
    [
     "hf-kant",
-    0,
+    1,
     "Fenomenoa eta noumenoa"
    ]
   ],
@@ -1554,7 +1554,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-kant",
    "sec": 3,
-   "txt": "Kant: zer ezagut dezaket. Psikologia zientifiko bati jarri zion objekzioa da Fechnerrek eta Wundtek erantzun zioten erronka."
+   "txt": "Kant: zer ezagut dezaket, eta zergatik ez den psikologikoa haren galdera, nahiz eta Helmholtzen «goitik beherako» pertzepzioak hura berresten duela dirudien."
   },
   {
    "k": "hf-analitica",
@@ -1764,7 +1764,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-aa",
    "sec": 6,
-   "txt": "Aristoteles: logika eta generoaren eta diferentziaren bidezko definizioa, Roschek zalantzan jarri zuen kontzeptuaren eredu klasikoa."
+   "txt": "Aristoteles: logika eta abstrakzioa, adimenak kasu zehatzetatik abiatuta unibertsala atzematen duen bidea. Hortik dator Roschek zalantzan jarri zuen kontzeptuaren eredu klasikoa."
   },
   {
    "k": "hf-racionalismo",
@@ -1832,7 +1832,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-sospecha",
-   "sec": 0,
+   "sec": 2,
    "txt": "Ricoeur: Marx, Nietzsche eta Freud «susmoaren maisu» gisa."
   },
   {
@@ -1899,7 +1899,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-ilustracion",
-   "sec": 0,
+   "sec": 1,
    "txt": "«Sapere aude»: Kantek nork bere kabuz pentsatzera ausartzeko eskatzen du. Asch-ek erakusten du zein zaila den hori, denek kontrakoa diotenean."
   }
  ],
@@ -1941,7 +1941,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-beauvoir",
-   "sec": 0,
+   "sec": 1,
    "txt": "Judith Butler: generoa arauak errepikatuz egiten den zerbait da, eta ez norbera den zerbait."
   },
   {
@@ -2263,12 +2263,6 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Susmoaren maisuak",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-sospecha/2"
  },
- "hf-sospecha/0": {
-  "subject": "hf",
-  "tema": "Susmoaren filosofoak: Marx, Nietzsche eta Freud",
-  "sec": "Ricoeur: susmoaren maisuak?",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-sospecha"
- },
  "fil-t5/8": {
   "subject": "fil",
   "tema": "Etikaren galderak",
@@ -2311,11 +2305,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Hannah Arendt",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-capitalismo/2"
  },
- "hf-ilustracion/0": {
+ "hf-ilustracion/1": {
   "subject": "hf",
   "tema": "Proiektu ilustratua: arrazoiaren indarra eta mugak",
-  "sec": "Adingabetasunetik espazio publikora",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-ilustracion"
+  "sec": "Ilustrazioa",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-ilustracion/1"
  },
  "fil-t6/12": {
   "subject": "fil",
@@ -2340,12 +2334,6 @@ const PSI_EXTERNOS_DATOS = {
   "tema": "Feminismo garaikidea: Simone de Beauvoir",
   "sec": "Simone de Beauvoir",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir/1"
- },
- "hf-beauvoir/0": {
-  "subject": "hf",
-  "tema": "Feminismo garaikidea: Simone de Beauvoir",
-  "sec": "Judith Butler: generoaren performatibitatea",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir"
  },
  "hf-siglo21/5": {
   "subject": "hf",
@@ -2401,10 +2389,10 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Aristoteles: eudaimonia ongi goren gisa",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-etica/3"
  },
- "hf-kant/0": {
+ "hf-kant/1": {
   "subject": "hf",
   "tema": "Kanten filosofia kritikoa eta metafisikaren arazoa",
-  "sec": "Fenomenoa eta noumenoa: metafisikaren arazoa",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant"
+  "sec": "Ilustrazioak bere burua aztertzen du",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant/1"
  }
 };

@@ -92,8 +92,8 @@
 
     { type: "h", x: { es: "En el móvil", eu: "Mugikorrean" } },
     { type: "img", src: "08_movil.jpg", w: "movil", cap: { es: "La web en el móvil: el menú se abre con el botón ☰.", eu: "Webgunea mugikorrean: menua ☰ botoiarekin irekitzen da." } },
-    { type: "p", x: { es: "En el móvil la web es la misma. El menú se pliega en el botón <strong>☰</strong> y los apartados del tema, en un desplegable encima del texto. Las tablas anchas se pueden deslizar hacia los lados.",
-                      eu: "Mugikorrean webgunea bera da. Menua <strong>☰</strong> botoian tolesten da, eta gaiaren atalak, testuaren gaineko zabalgarri batean. Taula zabalak alboetara irristatu daitezke." } },
+    { type: "p", x: { es: "En el móvil la web es la misma. El menú se pliega en el botón <strong>☰</strong> y los apartados del tema, en un desplegable encima del texto. Las tablas anchas se pueden deslizar hacia los lados. Esta guía se abre desde ese mismo menú.",
+                      eu: "Mugikorrean webgunea bera da. Menua <strong>☰</strong> botoian tolesten da, eta gaiaren atalak, testuaren gaineko zabalgarri batean. Taula zabalak alboetara irristatu daitezke. Gida hau menu horretatik bertatik irekitzen da." } },
 
     { type: "h", x: { es: "Un plan para estudiar un tema", eu: "Gai bat ikasteko plan bat" } },
     { type: "steps", rows: [
@@ -123,9 +123,9 @@
           return '<div class="guia-row"><div class="guia-n"><strong>' + t(r.nombre) + '</strong></div><div class="guia-d">' + t(r.texto) + '</div></div>';
         }).join("") + '</div>';
       case "steps":
-        return '<ol class="guia-steps">' + b.rows.map(function(r){
+        return '<ol class="guia-steps">' + b.rows.map(function(r, i){
           var v = abre(r.view);
-          return '<li><strong>' + t(r.titulo) + '</strong><span>' + t(r.texto) + '</span>' +
+          return '<li><b class="guia-pnum" aria-hidden="true">' + (i + 1) + '</b><strong>' + t(r.titulo) + '</strong><span>' + t(r.texto) + '</span>' +
             (v ? '<button type="button" class="guia-abrir" data-gv="' + v + '">' + t(U.abrir) + ' →</button>' : '') + '</li>';
         }).join("") + '</ol>';
     }
@@ -142,6 +142,18 @@
     if (a){ e.preventDefault(); var d = document.getElementById(a.getAttribute("data-gi")); if (d) d.scrollIntoView({ block: "start" }); }
   });
   if (btn){ btn.title = t(U.titulo); btn.setAttribute("aria-label", t(U.titulo)); btn.addEventListener("click", function(){ (window.show || show)("guia"); }); }
+  /* (10-12) en el móvil el «?» no cabe en la cabecera (guia.css): la guía va también como última entrada del menú ☰,
+     para llegar a ella desde cualquier pantalla y no solo desde la ficha de la asignatura */
+  var tabs = document.getElementById("tabs");
+  if (tabs && !tabs.querySelector(".guia-nav")){
+    var gn = document.createElement("button"); gn.type = "button"; gn.className = "guia-nav"; gn.textContent = t(U.titulo);
+    gn.addEventListener("click", function(){
+      tabs.classList.remove("open");
+      var nt = document.getElementById("navtoggle"); if (nt) nt.setAttribute("aria-expanded", "false");
+      (window.show || show)("guia");
+    });
+    tabs.appendChild(gn);
+  }
   /* enlace al pie de la ficha de la asignatura (nada encima: docs/35, 4.1) */
   function pie(){
     var f = document.getElementById("psi"); if (!f || f.querySelector(".guia-pie")) return;
