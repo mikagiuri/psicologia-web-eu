@@ -13,7 +13,7 @@ const EXPERIMENTOS = [
   "filosofia": [
    [
     "hf-kant",
-    3,
+    2,
     "Kant: zer ezagut dezakedan"
    ],
    [
@@ -65,8 +65,8 @@ const EXPERIMENTOS = [
   "criticas": "Azterlanak kritika serioak jaso zituen hasieratik: testa ez zen fidagarria hain haur txikiekin, efektua ikasle gutxi batzuengan pilatzen zen, eta errepikatzeko saioek emaitza irregularrak eman zituzten. Ondorengo berrikuspenen arabera, irakasleen itxaropenek badute eragina, baina txikia, eta batez ere ikasturtearen hasieran, irakasleak oraindik ikasleak ezagutzen ez dituenean. Bertsio herrikoiak dio nahikoa dela norbaitengan sinestea hura eraldatzeko; hori gehiegikeria handia da.",
   "filosofia": [
    [
-    "fil-t2",
-    5,
+    "fil-t2-ampliacion",
+    3,
     "Kultura, identitatea eta aniztasuna: sozializazioa"
    ],
    [
@@ -89,8 +89,8 @@ const EXPERIMENTOS = [
   "criticas": "Paziente gutxi dira, eta denek urteak daramatzate epilepsia larriarekin; horregatik, zuhur jokatu behar da orokortzean. Azterlan berrien arabera, paziente horiek uste zen baino batasun handiagoa gordetzen dute zeregin batzuetan. Eta hemendik ez da ondorioztatzen «ezkerreko hemisferioko» edo «eskuineko hemisferioko» pertsonak daudelako ideia herrikoia.",
   "filosofia": [
    [
-    "fil-t2",
-    7,
+    "fil-t2-ampliacion",
+    6,
     "Identitate pertsonalaren arazoa"
    ],
    [
@@ -118,8 +118,8 @@ const EXPERIMENTOS = [
   "criticas": "Lehen azterlana une jakin bateko alderaketa zen, eta horrek ez du kausa frogatzen. 2011n, Maguirek eta Katherine Woollettek taxilari izan nahi zutenei jarraipena egin zieten urteetan: hipokanpoa hazi egin zen azterketa gainditu zutenengan, eta ez utzi zutenengan, ezta kontrol-taldean ere. Kostua: taxilariek emaitza zertxobait okerragoak zituzten ikusizko memoriako beste zeregin batzuetan.",
   "filosofia": [
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?"
    ],
    [
@@ -305,8 +305,8 @@ const EXPERIMENTOS = [
     "Giza ezagutza: fida al gaitezke hautematen eta gogoratzen dugunaz?"
    ],
    [
-    "fil-t2",
-    7,
+    "fil-t2-ampliacion",
+    6,
     "Identitate pertsonalaren arazoa"
    ],
    [
@@ -325,7 +325,7 @@ const EXPERIMENTOS = [
   "pregunta": "Nola iristen da ezer esan nahi ez duen estimulu bat erantzun automatiko bat eragitera?",
   "montaje": "Pavlovek digestioa aztertzen zuen, eta txakurren listua neurtzen zuen ahoari lotutako hodi baten bidez. Ohartu zen txakurrak janaria baino lehen hasten zirela listua jariatzen, janaria zekarkiena ikusi edo entzutean. Hori aztertzeko, estimulu neutro bat aurkezten zuen (soinu bat, argi bat, larruazaleko ukitu bat) janaria eman baino lehentxeago, eta parekatze hori askotan errepikatzen zuen. Gero estimulua bakarrik aurkezten zuen, eta listu-tantak neurtzen zituen.",
   "resultado": "Hainbat parekatzeren ondoren, estimuluak bakarrik listu-jarioa eragiten zuen. Janaririk gabe askotan aurkezten bazen, erantzuna itzali egiten zen (iraungipena), baina atsedenaldi baten ondoren itzuli egiten zen, ahulago (berezko berreskurapena). Txakurrek antzeko estimuluei ere erantzuten zieten (orokortzea), eta ikasten zuten janaria zekarren estimulua besteetatik bereizten (bereizketa).",
-  "interpretacion": "Pavlovek garun-kortexean konexio berriak eratzea zela azaldu zuen: «erreflexu baldintzatu» bat, jaiotzetikoei gehitzen zaiena. Watsonek ikaskuntza ororen oinarrizko piezatzat hartu zuen baldintzapena, eta harekin sortu zuen konduktismoa.",
+  "interpretacion": "Pavlovek garun-kortexean konexio berriak eratzea zela azaldu zuen: «erreflexu baldintzatu» bat, jaiotzatikoei gehitzen zaiena. Watsonek ikaskuntza ororen oinarrizko piezatzat hartu zuen baldintzapena, eta harekin sortu zuen konduktismoa.",
   "criticas": "Gaur badakigu baldintzapena ez dela hurbiltasun hutsezko asoziazio mekaniko soil bat: animaliak ikasten du zein estimuluk <em>iragartzen</em> duen beste bat. Estimulu batek lehendik janaria iragartzen bazuen, beste bat gehitzeak ez du ikaskuntzarik sortzen (Leon Kaminek 1969an deskribatutako «blokeoa»). Eta biologiak asoziazio batzuk beste batzuk baino askoz errazago egiten ditu (Garcia eta Koelling, 1966).",
   "filosofia": [
    [
@@ -334,8 +334,8 @@ const EXPERIMENTOS = [
     "Hume: ohitura eta itxaropena"
    ],
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?: konduktismoa"
    ]
   ],
@@ -353,8 +353,8 @@ const EXPERIMENTOS = [
   "criticas": "Metodoari buruzko kritikak daude: haur bakarra, neurri ez oso zehatzak, eta beste batzuek erabat errepikatzea lortu ez zuten emaitzak. Eta, batez ere, kritika etikoak: haur bati beldurra eragin zioten, gero hura desegiten saiatu gabe. Gaur egun ez luke etika-batzorde batek ere onartuko. Gainera, Alberten benetako identitatea eta harekin zer gertatu zen eztabaidan daude oraindik historialarien artean.",
   "filosofia": [
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?: konduktismoa"
    ],
    [
@@ -377,8 +377,8 @@ const EXPERIMENTOS = [
   "criticas": "Kolpeak jasotzeko egindako panpina bat jotzea ez da pertsona bati eraso egitea bezalakoa, eta laborategiko egoera artifiziala zen. Eztabaidatu da, halaber, haur txikiak frustratzearen eta jokabide erasokorrak irakastearen etika. Esperimentua asko erabili da telebistako eta bideo-jokoetako indarkeriari buruzko eztabaidan; arlo horretan, ikerketaren emaitzek ñabardura gehiago dituzte.",
   "filosofia": [
    [
-    "fil-t2",
-    5,
+    "fil-t2-ampliacion",
+    3,
     "Kultura, identitatea eta aniztasuna: sozializazioa"
    ],
    [
@@ -468,7 +468,7 @@ const EXPERIMENTOS = [
   "criticas": "Aurkitu zituzten aldeak txikiak izan ziren, eta esperimentua errepikatzeko saioek emaitza irregularrak eman dituzte: azalpenik gabeko aktibazioa zerbait desatsegin gisa bizi ohi da, ez edozein emozio gisa. Gaur egun, gainera, ez litzateke onartuko parte-hartzaileak engainatuz substantzia bat injektatzea. Hala ere, beste bide batzuetatik berretsi da gure aktibazioa interpretatu egiten dugula eta batzuetan gaizki atribuitzen dugula; adibidez, Duttonen eta Aronen zubiaren azterketak.",
   "filosofia": [
    [
-    "fil-t2",
+    "fil-t2-ampliacion",
     2,
     "Gorputza eta gogamena: emozioak, balioesten duen gorputza"
    ],
@@ -516,7 +516,7 @@ const EXPERIMENTOS = [
   "criticas": "Jatorrizko lagina txikia zen, eta unibertsitate bateko irakasleen eta ikasleen seme-alabek osatzen zuten. Beste azterketa batek (Celeste Kidd eta haren lankideak, 2013) erakutsi zuen haurrek askoz gutxiago itxaroten dutela helduak promesa bat hautsi berri badu. Esperimentua ezagun egin zen «borondate-indarrak» arrakasta erabakitzen duela frogatzen omen zuelako, baina datuek ez dute ondorio hori babesten.",
   "filosofia": [
    [
-    "fil-t2",
+    "fil-t2-ampliacion",
     2,
     "Gorputza eta gogamena: desiratzea eta nahi izatea"
    ],
@@ -569,8 +569,8 @@ const EXPERIMENTOS = [
   "criticas": "Ama artifizialekin bakarrik hazitako kumeek jokabide- eta harreman-arazo larriak izan zituzten heldutan, eta Harlowek erabateko isolamenduari buruz geroago egindako esperimentuek muturreko sufrimendua eragin zieten animaliei. Animaliekin egiten den esperimentazioaren erregulazio etikoa bultzatu zuten kasuetako bat dira. Zuhur jokatu behar da, halaber, tximinoetan behatutakoa gizakiengana eramatean.",
   "filosofia": [
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?: amaitu gabe jaiotzen gara"
    ],
    [
@@ -608,7 +608,7 @@ const EXPERIMENTOS = [
   "filosofia": [
    [
     "hf-posmodernidad",
-    0,
+    5,
     "Foucault: jakintza, boterea eta «normala» denaren kategoria"
    ],
    [
@@ -646,7 +646,7 @@ const EXPERIMENTOS = [
   "filosofia": [
    [
     "hf-ilustracion",
-    1,
+    2,
     "«Sapere aude»: ausartu zeure kabuz pentsatzera"
    ],
    [
@@ -684,7 +684,7 @@ const EXPERIMENTOS = [
   "filosofia": [
    [
     "hf-capitalismo",
-    2,
+    8,
     "Hannah Arendt: gaizkiaren banalitatea"
    ],
    [
@@ -739,8 +739,8 @@ const EXPERIMENTOS = [
   "criticas": "Proba laburra eta artifiziala da, eta klase ertaineko familia estatubatuarrekin asmatu zen. Marinus van IJzendoornek eta Pieter Kroonenbergek zortzi herrialdetako azterlanak bildu zituzten 1988an: atxikimendu segurua zen ohikoena guztietan, baina beste bien proportzioa aldatu egiten zen (saihestzaile gehiago Alemanian, anbibalente gehiago Japonian eta Israelen). Horrek pentsarazten du probak hazkuntza-ohiturak ere neurtzen dituela; hala ere, herrialde beraren barruko aldeak herrialdeen artekoak baino handiagoak ziren. Jerome Kaganek eragozpen bat jarri zuen: behatutakoaren zati bat haurraren tenperamentuari zor zaio. Eta haurtzaroko atxikimenduaren eta helduaroko bizitzaren arteko jarraitutasuna neurrizkoa baino ez da.",
   "filosofia": [
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?: maitasuna zer den, eztabaidagai"
    ],
    [
@@ -777,8 +777,8 @@ const EXPERIMENTOS = [
   "criticas": "Uharte bakarra eta belaunaldi bakarra da; beraz, zuhur jokatu behar da orokortzean. Mota honetako azterlanek erakusten dute zer doan aurrera ateratzearekin batera, baina ez dute frogatzen hori haren kausa denik. Eta «erresilientzia» hitza erantzukizun osoa pertsonaren gain jartzeko erabili da gerora, nahiz eta azterlanak berak erakusten duen neurri handian pertsonak inguruan dituen laguntzen araberakoa dela.",
   "filosofia": [
    [
-    "fil-t2",
-    8,
+    "fil-t2-ampliacion",
+    7,
     "Existentziaren zentzua: Frankl eta bizitzeko zergati bat"
    ],
    [
@@ -843,8 +843,8 @@ const CASOS_CLINICOS = [
   "pensar": "Molaisonek ezin zuen 1953tik aurrerako bere bizitzaren oroitzapenik eraiki, baina atsegina, jakin-mina zuena eta txantxazalea izaten jarraitzen zuen. Identitatearen zer zati geratzen da oroitzapen berririk ez dagoenean?",
   "filosofia": [
    [
-    "fil-t2",
-    7,
+    "fil-t2-ampliacion",
+    6,
     "Identitate pertsonalaren arazoa"
    ],
    [
@@ -883,8 +883,8 @@ const CASOS_CLINICOS = [
   "pensar": "Clive Wearing 1985 baino lehenagoko pertsona bera al da? Saiatu irizpide bakoitzarekin erantzuten: gorputza, memoria, izaera, emaztearekiko maitasuna.",
   "filosofia": [
    [
-    "fil-t2",
-    7,
+    "fil-t2-ampliacion",
+    6,
     "Identitate pertsonalaren arazoa"
    ],
    [
@@ -1015,13 +1015,13 @@ const CASOS_CLINICOS = [
   "pensar": "Aristotelesen ustez, gizakia lógos duen animalia da. Norbaitek ez badu lengoaia menderatzea lortzen beste batzuek egin ziotenagatik, zer esaten digu horrek gizakiarengan «naturala» denaz?",
   "filosofia": [
    [
-    "fil-t2",
-    6,
+    "fil-t2-ampliacion",
+    5,
     "Kontzientzia, hizkuntza eta pertsona"
    ],
    [
-    "fil-t2",
-    4,
+    "fil-t2-ampliacion",
+    1,
     "Natura ala kultura?"
    ]
   ],
@@ -1060,13 +1060,13 @@ const CASOS_CLINICOS = [
   "pensar": "Norbaitek argi pentsatzen badu baina ezin badu esan, hitzekin pentsatzen al du? Eta zer esango zenuke jariotasunez hitz egin arren zentzuzko ezer esaten ez duenaz?",
   "filosofia": [
    [
-    "fil-t2",
-    6,
+    "fil-t2-ampliacion",
+    5,
     "Kontzientzia, hizkuntza eta pertsona"
    ],
    [
     "hf-analitica",
-    0,
+    3,
     "Wittgenstein: hizkuntzaren bi irudi"
    ]
   ],
@@ -1100,7 +1100,7 @@ const CASOS_CLINICOS = [
   "pensar": "Garuneko eremu bateko lesio batek pertsona baten izaera aldatzen badu, zer esaten digu horrek gogamenaren eta gorputzaren arteko harremanaz? Eta bakoitzak bere izaeraz duen erantzukizunaz?",
   "filosofia": [
    [
-    "fil-t2",
+    "fil-t2-ampliacion",
     2,
     "Gorputza eta gogoa"
    ],
@@ -1192,7 +1192,7 @@ const CASOS_CLINICOS = [
   "filosofia": [
    [
     "hf-sospecha",
-    2,
+    4,
     "Freud: susmo psikikoa"
    ],
    [
@@ -1277,12 +1277,12 @@ const CASOS_CLINICOS = [
   "pensar": "«Nire burua galdu dut». Gaixotasunak oroitzapenak ezabatzen eta izaera aldatzen baditu, pertsona bera al da oraindik? Zer zor diogu nor den gogoratzen ez duenari?",
   "filosofia": [
    [
-    "fil-t2",
-    7,
+    "fil-t2-ampliacion",
+    6,
     "Identitate pertsonalaren arazoa"
    ],
    [
-    "fil-t2",
+    "fil-t2-ampliacion",
     2,
     "Gorputza eta gogoa"
    ],
@@ -1333,7 +1333,7 @@ const CASOS_CLINICOS = [
    ],
    [
     "hf-kant",
-    1,
+    3,
     "Fenomenoa eta noumenoa"
    ]
   ],
@@ -1470,7 +1470,7 @@ const CASOS_CLINICOS = [
    ],
    [
     "hf-existencialismo",
-    0,
+    2,
     "Heidegger: heriotzarako-izatea"
    ]
   ],
@@ -1553,18 +1553,18 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-kant",
-   "sec": 3,
+   "sec": 2,
    "txt": "Kant: zer ezagut dezaket, eta zergatik ez den psikologikoa haren galdera, nahiz eta Helmholtzen «goitik beherako» pertzepzioak hura berresten duela dirudien."
   },
   {
    "k": "hf-analitica",
-   "sec": 1,
+   "sec": 5,
    "txt": "XX. mendeko zientziaren filosofia: Vienako Zirkulutik Popper, Kuhn eta Feyerabendengana."
   }
  ],
  "psi-cerebro": [
   {
-   "k": "fil-t2",
+   "k": "fil-t2-ampliacion",
    "sec": 2,
    "txt": "Gorputza eta gogamena: dualismoa eta monismoa, Platon eta Descartesengandik gaur egungo neurozientziara, eta emozioak, batasun bat garelako froga gisa."
   },
@@ -1579,13 +1579,13 @@ const PUENTES_PSI_DATOS = {
    "txt": "Askeak al gara? Determinismoaren aurreko jarrerak, Libeten esperimentuarekin."
   },
   {
-   "k": "fil-t2",
-   "sec": 7,
+   "k": "fil-t2-ampliacion",
+   "sec": 6,
    "txt": "Identitate pertsonala, garun zatituarekin eta amnesia-kasuekin."
   },
   {
-   "k": "fil-t2",
-   "sec": 4,
+   "k": "fil-t2-ampliacion",
+   "sec": 1,
    "txt": "Natura ala kultura?: zenbateko pisua duten geneek, bikiekin egindako azterketak eta tabula rasaren eztabaida."
   },
   {
@@ -1618,7 +1618,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "fil-t3",
    "sec": 1,
-   "txt": "1. mailan ikusi zenituen pertzepzioa eraikuntza gisa, Gestalten legeak, konstantziak, ilusioak eta arreta-faltagatiko itsutasuna. Hemen fenomeno horietara itzuliko zara, eta arreta, sakonera eta goitik beherako prozesamendua gehituko dituzu."
+   "txt": "1. Batxilergoko webgunean daude pertzepzioa eraikuntza gisa, Gestalten legeak, konstantziak, ilusioak eta arreta-faltagatiko itsutasuna. Hemen arreta, sakonera eta goitik beherako prozesamendua gehitzen dira."
   },
   {
    "k": "fil-t3",
@@ -1647,7 +1647,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-kant",
-   "sec": 3,
+   "sec": 2,
    "txt": "Kant: espazioa eta denbora gure sentimenaren formak dira. Lot ezazu Gestaltekin eta goitik beherako prozesamenduarekin."
   }
  ],
@@ -1655,11 +1655,11 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "fil-t3",
    "sec": 1,
-   "txt": "1. mailan ikusi zenituen memoria motak, Schacterren erroreak eta memoria berreraikitzailea (Bartlett, Loftus). Hemen haietara itzuliko zara, azaltzen dituzten ereduekin eta ahanzturarekin."
+   "txt": "1. Batxilergoko webgunean daude memoria motak, Schacterren erroreak eta memoria berreraikitzailea (Bartlett, Loftus). Hemen haiek azaltzen dituzten ereduak eta ahanztura gehitzen dira."
   },
   {
-   "k": "fil-t2",
-   "sec": 7,
+   "k": "fil-t2-ampliacion",
+   "sec": 6,
    "txt": "Identitate pertsonalaren arazoa: Locke, Reid eta Clive Wearing eta Henry Molaisonen kasuak, filosofiatik begiratuta."
   },
   {
@@ -1685,13 +1685,13 @@ const PUENTES_PSI_DATOS = {
  ],
  "psi-aprendizaje": [
   {
-   "k": "fil-t2",
-   "sec": 4,
+   "k": "fil-t2-ampliacion",
+   "sec": 1,
    "txt": "Natura ala kultura?: konduktismoa, garenari buruzko sei jarreretako bat, eta tabula rasaren eztabaida."
   },
   {
-   "k": "fil-t2",
-   "sec": 6,
+   "k": "fil-t2-ampliacion",
+   "sec": 5,
    "txt": "Chomsky Skinnerren aurka: zergatik ez den lengoaia imitazioz eta errefortzuz soilik ikasten."
   },
   {
@@ -1717,7 +1717,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-metafisica",
    "sec": 3,
-   "txt": "Locke jaiotzetiko ideien aurka: gogamena paper zuri bat da; konduktistek muturreraino eraman zuten irudi hori."
+   "txt": "Locke jaiotzatiko ideien aurka: gogamena paper zuri bat da; konduktistek muturreraino eraman zuten irudi hori."
   },
   {
    "k": "hf-platon",
@@ -1747,8 +1747,8 @@ const PUENTES_PSI_DATOS = {
    "txt": "Jakintza zientifikoa: berrestea ez da nahikoa; hipotesia ezeztatuko lukeena bilatu behar da. Hain zuzen, Wasonen atazak erakusten du hori kosta egiten zaigula."
   },
   {
-   "k": "fil-t2",
-   "sec": 6,
+   "k": "fil-t2-ampliacion",
+   "sec": 5,
    "txt": "Kontzientzia, lengoaia eta pertsona: Chomsky eta estimuluaren pobrezia, eta lengoaiari eta pentsamenduari buruzko hiru jarrerak (Sapir eta Whorf, Piaget, Vygotski)."
   },
   {
@@ -1758,7 +1758,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-analitica",
-   "sec": 0,
+   "sec": 3,
    "txt": "Wittgenstein: lengoaiaren mugak eta, gero, hizkuntza-jokoak eta familia-antzekotasunak."
   },
   {
@@ -1769,12 +1769,12 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-racionalismo",
    "sec": 2,
-   "txt": "Descartes eta jaiotzetiko ideiak; Chomskyk lengoaiarentzat aldarrikatu zituen bere «hizkuntzalaritza kartesiarrean»."
+   "txt": "Descartes eta jaiotzatiko ideiak; Chomskyk lengoaiarentzat aldarrikatu zituen bere «hizkuntzalaritza kartesiarrean»."
   }
  ],
  "psi-emocion": [
   {
-   "k": "fil-t2",
+   "k": "fil-t2-ampliacion",
    "sec": 2,
    "txt": "Emozioak, gorputzaren eta gogamenaren batasun gisa: Darwin, Ekman eta Barrett, James eta Cannon, Nussbaum, eta Platonengandik Spinozarainoko tradizioa. Baita desioa eta borondatea ere."
   },
@@ -1794,8 +1794,8 @@ const PUENTES_PSI_DATOS = {
    "txt": "Spinoza: afektuen morrontzatik haiek ulertzearen askatasunera."
   },
   {
-   "k": "fil-t2",
-   "sec": 8,
+   "k": "fil-t2-ampliacion",
+   "sec": 7,
    "txt": "Existentziaren zentzua: beharrez harago mugiarazten gaituena, Franklekin."
   },
   {
@@ -1827,12 +1827,12 @@ const PUENTES_PSI_DATOS = {
  "psi-personalidad": [
   {
    "k": "hf-sospecha",
-   "sec": 2,
+   "sec": 4,
    "txt": "Freud Filosofiaren Historian, sakon: inkontzientea, zera, nia eta supernia, eta bere buruaren jabe den subjektuaren irudiari egiten dion zauria."
   },
   {
    "k": "hf-sospecha",
-   "sec": 2,
+   "sec": 5,
    "txt": "Ricoeur: Marx, Nietzsche eta Freud «susmoaren maisu» gisa."
   },
   {
@@ -1841,8 +1841,8 @@ const PUENTES_PSI_DATOS = {
    "txt": "Historian zehar gizakia ulertzeko izan diren erak, Freud eta existentzialismora arte."
   },
   {
-   "k": "fil-t2",
-   "sec": 7,
+   "k": "fil-t2-ampliacion",
+   "sec": 6,
    "txt": "Identitate pertsonala eta Eriksonen identitate-krisiak."
   },
   {
@@ -1857,12 +1857,12 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-posmodernidad",
-   "sec": 0,
+   "sec": 5,
    "txt": "Foucault: nola sortu diren «normala» edo «gaixoa» bezalako kategoriak, eta zer lotura duten boterearekin."
   },
   {
    "k": "hf-existencialismo",
-   "sec": 0,
+   "sec": 3,
    "txt": "Sartre: fede txarra, norberaren askatasuna bere gain ez hartzeko nork bere buruari gezurra esatea; Freuden inkontzientearen alternatiba da."
   },
   {
@@ -1875,7 +1875,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "fil-t5",
    "sec": 4,
-   "txt": "1. mailan Milgramen esperimentua xehetasunez aztertu zenuen, situazionismoaren argudiorik sendoena den aldetik: Harmanek eta Dorisek hura erabiltzen dute izaera Aristotelesek uste bezain egonkorra ote den zalantzan jartzeko."
+   "txt": "1. Batxilergoko webgunean dago Milgramen esperimentua xehetasunez, situazionismoaren argudiorik sendoena den aldetik: Harmanek eta Dorisek hura erabiltzen dute izaera Aristotelesek uste bezain egonkorra ote den zalantzan jartzeko."
   },
   {
    "k": "fil-t6",
@@ -1894,12 +1894,12 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-capitalismo",
-   "sec": 2,
+   "sec": 8,
    "txt": "Hannah Arendt eta gaizkiaren banalitatea: Eichmannen aurkako epaiketa Milgramen esperimentuen garai berekoa da, eta beste bide batetik antzeko ideia batera iristen da."
   },
   {
    "k": "hf-ilustracion",
-   "sec": 1,
+   "sec": 2,
    "txt": "«Sapere aude»: Kantek nork bere kabuz pentsatzera ausartzeko eskatzen du. Asch-ek erakusten du zein zaila den hori, denek kontrakoa diotenean."
   }
  ],
@@ -1907,11 +1907,11 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "fil-t5",
    "sec": 4,
-   "txt": "1. mailan adiskidetasuna ikasi zenuen Aristotelesen arabera: haren hiru motak, eta zergatik «lagunik gabe inork ez lukeen bizitzea aukeratuko»."
+   "txt": "1. Batxilergoko webgunean dago adiskidetasuna Aristotelesen arabera: haren hiru motak, eta zergatik «lagunik gabe inork ez lukeen bizitzea aukeratuko»."
   },
   {
-   "k": "fil-t2",
-   "sec": 4,
+   "k": "fil-t2-ampliacion",
+   "sec": 1,
    "txt": "Maitasuna zer den, eztabaidagai: eboluzioaren mekanismo bat, soziobiologiaren arabera, edo gizaki egin gintuena, Maturanaren arabera."
   },
   {
@@ -1941,7 +1941,7 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-beauvoir",
-   "sec": 1,
+   "sec": 2,
    "txt": "Judith Butler: generoa arauak errepikatuz egiten den zerbait da, eta ez norbera den zerbait."
   },
   {
@@ -1952,8 +1952,8 @@ const PUENTES_PSI_DATOS = {
  ],
  "psi-vida": [
   {
-   "k": "fil-t2",
-   "sec": 8,
+   "k": "fil-t2-ampliacion",
+   "sec": 7,
    "txt": "Existentziaren zentzua: Frankl eta zentzuaren nahimena, eta Camus absurduaren aurrean. Filosofiak bere buruari galdetzen dio bizitzak bizitzea merezi ote duen, eta erantzun egiten du."
   },
   {
@@ -1983,12 +1983,12 @@ const PUENTES_PSI_DATOS = {
   },
   {
    "k": "hf-existencialismo",
-   "sec": 0,
+   "sec": 2,
    "txt": "Heidegger: heriotzarako-izatea, edo nola aldatzen duen bizitzeko modua hilkorra zarela jakiteak."
   },
   {
    "k": "hf-existencialismo",
-   "sec": 0,
+   "sec": 4,
    "txt": "Camus: absurdua eta matxinada. Haren erantzuna bizitzea da."
   },
   {
@@ -2013,7 +2013,7 @@ const PSI_EXTERNOS_DATOS = {
  },
  "fil-t2/1": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Gizakia: begirada filosofikoa",
   "sec": "Gizakia historian zehar ulertzeko modu filosofikoak",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/1"
  },
@@ -2029,23 +2029,23 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Arrazionalismoa eta enpirismoa",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-racionalismo/1"
  },
- "hf-kant/3": {
+ "hf-kant/2": {
   "subject": "hf",
   "tema": "Kanten filosofia kritikoa eta metafisikaren arazoa",
   "sec": "Zer jakin dezaket? Filosofia transzendentala",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant/3"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant/2"
  },
- "hf-analitica/1": {
+ "hf-analitica/5": {
   "subject": "hf",
   "tema": "Hizkuntza eta Zientzia",
   "sec": "Zientziaren filosofia: Vienako Zirkulutik Feyerabendera",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-analitica/1"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-analitica/5"
  },
- "fil-t2/2": {
+ "fil-t2-ampliacion/2": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Gorputza eta gogoa: gorputza gara, arima, ala biak?",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/2"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/2"
  },
  "fil-metafisica/5": {
   "subject": "fil",
@@ -2059,17 +2059,17 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Askeak al gara? Determinismoa, indeterminismoa, libertarismoa eta konpatibilismoa",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-metafisica/7"
  },
- "fil-t2/7": {
+ "fil-t2-ampliacion/6": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Identitate pertsonalaren arazoa",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/7"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/6"
  },
- "fil-t2/4": {
+ "fil-t2-ampliacion/1": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Natura ala kultura? Animalia biologikoa eta kulturala",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/4"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/1"
  },
  "hf-racionalismo/2": {
   "subject": "hf",
@@ -2155,11 +2155,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Filosofia eta zinema: Memento (Christopher Nolan, 2000)",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-descartes-makro/27"
  },
- "fil-t2/6": {
+ "fil-t2-ampliacion/5": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Kontzientzia, hizkuntza eta pertsona",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/6"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/5"
  },
  "fil-t5/4": {
   "subject": "fil",
@@ -2197,11 +2197,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Dedukzioa eta indukzioa",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t4/3"
  },
- "hf-analitica/0": {
+ "hf-analitica/3": {
   "subject": "hf",
   "tema": "Hizkuntza eta Zientzia",
   "sec": "Wittgenstein: hizkuntzaren bi irudi",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-analitica"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-analitica/3"
  },
  "hf-aa/6": {
   "subject": "hf",
@@ -2221,11 +2221,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Etika: morrontzatik askatasunera",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-spinoza-sistema/8"
  },
- "fil-t2/8": {
+ "fil-t2-ampliacion/7": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Existentziaren zentzua",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/8"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/7"
  },
  "hf-helenismo/2": {
   "subject": "hf",
@@ -2257,11 +2257,17 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Arima",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-platon/5"
  },
- "hf-sospecha/2": {
+ "hf-sospecha/4": {
   "subject": "hf",
   "tema": "Susmoaren filosofoak: Marx, Nietzsche eta Freud",
   "sec": "Susmoaren maisuak",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-sospecha/2"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-sospecha/4"
+ },
+ "hf-sospecha/5": {
+  "subject": "hf",
+  "tema": "Susmoaren filosofoak: Marx, Nietzsche eta Freud",
+  "sec": "Ricoeur: susmoaren maisuak?",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-sospecha/5"
  },
  "fil-t5/8": {
   "subject": "fil",
@@ -2269,17 +2275,17 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Nola eratzen da judizio morala? Piagetetik Gilliganera",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t5/8"
  },
- "hf-posmodernidad/0": {
+ "hf-posmodernidad/5": {
   "subject": "hf",
   "tema": "Postmodernitatea",
   "sec": "Foucault: genealogia, boterea eta biopolitika",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-posmodernidad"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-posmodernidad/5"
  },
- "hf-existencialismo/0": {
+ "hf-existencialismo/3": {
   "subject": "hf",
   "tema": "Existentzialismoa",
-  "sec": "",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-existencialismo"
+  "sec": "Sartre",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-existencialismo/3"
  },
  "fil-conciencia-espejo/4": {
   "subject": "fil",
@@ -2299,17 +2305,17 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "XX. mendeko totalitarismoak: eztabaidatutako kontzeptu bat",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t6/14"
  },
- "hf-capitalismo/2": {
+ "hf-capitalismo/8": {
   "subject": "hf",
   "tema": "Kapitalismoaren kritika: Marxetik Rawlsera",
   "sec": "Hannah Arendt",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-capitalismo/2"
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-capitalismo/8"
  },
- "hf-ilustracion/1": {
+ "hf-ilustracion/2": {
   "subject": "hf",
   "tema": "Proiektu ilustratua: arrazoiaren indarra eta mugak",
-  "sec": "Ilustrazioa",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-ilustracion/1"
+  "sec": "Adingabetasunetik espazio publikora",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-ilustracion/2"
  },
  "fil-t6/12": {
   "subject": "fil",
@@ -2335,6 +2341,12 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Simone de Beauvoir",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir/1"
  },
+ "hf-beauvoir/2": {
+  "subject": "hf",
+  "tema": "Feminismo garaikidea: Simone de Beauvoir",
+  "sec": "Judith Butler: generoaren performatibitatea",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-beauvoir/2"
+ },
  "hf-siglo21/5": {
   "subject": "hf",
   "tema": "XXI. Erronkak",
@@ -2353,17 +2365,29 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Epikureismoa: plazera eta minaren eza",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-helenismo/3"
  },
+ "hf-existencialismo/2": {
+  "subject": "hf",
+  "tema": "Existentzialismoa",
+  "sec": "Heidegger: Dasein, izatea eta heriotzaranzko izatea",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-existencialismo/2"
+ },
+ "hf-existencialismo/4": {
+  "subject": "hf",
+  "tema": "Existentzialismoa",
+  "sec": "Camus: absurdutasuna",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-existencialismo/4"
+ },
  "hf-siglo21/3": {
   "subject": "hf",
   "tema": "XXI. Erronkak",
   "sec": "Boterea, informazioa eta errendimendua",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-siglo21/3"
  },
- "fil-t2/5": {
+ "fil-t2-ampliacion/3": {
   "subject": "fil",
-  "tema": "Zer da gizakia?",
+  "tema": "Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
   "sec": "Kultura, identitatea eta aniztasuna",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2/5"
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web-eu/#teoria/fil-t2-ampliacion/3"
  },
  "fil-conciencia-espejo/5": {
   "subject": "fil",
@@ -2389,10 +2413,10 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Aristoteles: eudaimonia ongi goren gisa",
   "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-etica/3"
  },
- "hf-kant/1": {
+ "hf-kant/3": {
   "subject": "hf",
   "tema": "Kanten filosofia kritikoa eta metafisikaren arazoa",
-  "sec": "Ilustrazioak bere burua aztertzen du",
-  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant/1"
+  "sec": "Fenomenoa eta noumenoa: metafisikaren arazoa",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web-eu/#teoria/hf-kant/3"
  }
 };

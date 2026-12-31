@@ -53,7 +53,7 @@ window.VIEW_LOADERS = {
     // (19-10) #universo/cambio|elementos|lugares|alma|naturalista|grietas|puente|preguntas
     // (19-10) #palabra/tekhne|retorica|discurso|poetica|topicos|tradicion|preguntas
   comentario: "loadComentario", disertaciones: "loadDisert",
-  experimentos: "loadExperimento", casos_clinicos: "loadCasoClinico"   // (05-12) #experimentos/asch: Psicología, solo web local (js/experimentos.js)   // (29-09) enlaces profundos a un ejemplo resuelto o una disertación: #comentario/heraclito
+  teoriatest: "loadTeoriaTest", experimentos: "loadExperimento", casos_clinicos: "loadCasoClinico"   // (05-12) #experimentos/asch: Psicología, solo web local (js/experimentos.js)   // (29-09) enlaces profundos a un ejemplo resuelto o una disertación: #comentario/heraclito
 };
 
 /* enrutado por hash: admite «#vista» (compatibilidad) y «#vista/argumento» (enlace
@@ -165,12 +165,14 @@ window.addEventListener("hashchange", routeFromHash);
     if (!volver || !(y > 0)) return;
     apuntar = false;   // que el salto al principio de show() no pise lo apuntado mientras se recupera
     const ir = () => window.scrollTo(0, y);
+    ir();              // (29-12) ya, sin esperar al siguiente fotograma: la vista está repintada, y un navegador cargado puede tardar segundos en darlo
     requestAnimationFrame(() => { ir(); requestAnimationFrame(() => { ir(); apuntar = true; }); });
   });
 })();
 /* enrutado inicial tras cargar todos los scripts (para pasar por el show() ya envuelto por navctx).
    (29-09) Las webs del alumnado no tienen portada: sin hash, se abre la ficha de su materia. */
 document.addEventListener("DOMContentLoaded", function(){
+  hubCuestionarios();
   routeFromHash();
   if (!activeViewId()){
     const home = homeView();
@@ -204,7 +206,7 @@ document.addEventListener("DOMContentLoaded", function(){
    fuerzan un hash en la primera carga. Solo actualiza si la vista del cargador está
    activa (evita reescribir el hash en cargas colaterales como la tira «De este tema»). */
 function setDeepHash(go, arg){
-  const h = "#" + go + (arg != null && arg !== "" ? "/" + encodeURIComponent(String(arg)) : "");
+  const h = "#" + go + (arg != null && arg !== "" ? "/" + encodeURIComponent(String(arg)).replace(/%2F/gi, "/") : "");   // (22-12-2026) la barra de «tema/apartado» se deja tal cual, no «%2F»
   if (location.hash === h) return;
   try {
     if (history && history.replaceState) history.replaceState(null, "", h);
@@ -275,7 +277,8 @@ if (printBtn) printBtn.addEventListener("click", () => void 0 /* sin imprimir en
    de los enlaces curados de s.tools). Guardas typeof por si un build no trae alguna
    colección. Al pulsar una ficha, navctx.js preselecciona la materia en esa vista. */
 const HUB_PREGUNTAS = "{n} galdera", HUB_TARJETAS = "{n} txartel", HUB_FRASES = "{n} esaldi";
-function hubNum(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }   // 1293 → 1.293
+/* 1293 → 1.293; en inglés y en chino el millar va con coma (1,293) y en francés, con un espacio fino */
+function hubNum(n){ const sep = { en: ",", zh: ",", fr: "\u202f" }[(document.documentElement.lang || "es").slice(0, 2)] || "."; return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep); }
 function subjectResourceMap(subjId){
   const defs = [
     // «Clases» va la primera: la última def se sustituye por «Cuentos» en las webs sin Materiales.
@@ -302,6 +305,17 @@ function subjectResourceMap(subjId){
     const sub = m ? (tipo === "frases" ? HUB_FRASES : inn[1]).replace("{n}", hubNum(m)) : "";
     return n ? { go, label, n, sub, tipo } : null;
   }).filter(Boolean);
+}
+
+/* (30-12-2026) los cuestionarios de léxico se montan en DOMContentLoaded (quiz.js), después de pintar la ficha: la portada decía 43 y
+   la sección enseñaba 51. Con todos ya montados, la ficha «Cuestionarios» se pone al día con la misma cuenta. */
+function hubCuestionarios(){
+  Object.keys(SUBJECTS).forEach(id => {
+    const el = document.querySelector("#" + id + ' .hubtile[data-hub="cuestionarios"]'), r = el && subjectResourceMap(id).find(x => x.go === "cuestionarios");
+    if (!r) return;
+    el.querySelector(".hubtile-n").textContent = r.n;
+    const sub = el.querySelector(".hubtile-s"); if (sub) sub.textContent = r.sub;
+  });
 }
 
 function renderSubjects(){

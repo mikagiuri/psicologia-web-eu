@@ -3,8 +3,8 @@
    (05-12-2026, sesión «psicologia») Mapa de puentes de docs/42 (apartado 4), muestra de la fase 3: los de los temas
    «Percepción y atención» y «Psicología social», en las dos direcciones.
    - Clave de Psicología → apartados de fil, hf e ipc (bloque «En Filosofía» al pie del tema de Psicología).
-   - Clave de fil o hf → apartado de Psicología (bloque «En Psicología» al pie de ese tema), en condicional («Si cursas
-     Psicología…»), porque es optativa: no prometen nada que falte en Fil o HF (el profesor, 05-12). De IPC no sale ninguno:
+   - Clave de fil o hf → apartado de Psicología (bloque «En Psicología» al pie de ese tema), en presente («En
+     Psicología está…»; hasta el 28-12, «Si cursas Psicología…»): dicen dónde está, sin anunciar lo que se va a dar. De IPC no sale ninguno:
      la web de 2.º ESO no enlaza con Bachillerato.
    «sec» = número del <h2> dentro del tema, el mismo de la dirección #teoria/<clave>/<sec> que genera theoryview.js.
    Los títulos de tema y de apartado se leen en vivo de THEORY: no se copian aquí y no se enseña ningún número
@@ -21,6 +21,7 @@ window.PuentesPsi = (function(){
   function apartado(k, n){
     var T = typeof THEORY !== "undefined" ? THEORY[k] : null;
     if (!T) return (window.PSI_EXTERNOS && window.PSI_EXTERNOS[k + "/" + n]) || null;   // (05-12) web de Psicología del alumnado: destino en otra web publicada
+    if (T.secn && T.secn[n]) n = T.slug.indexOf(T.secn[n]) + 1;   // el orden cambió: «secn» dice qué apartado era el n
     var d = document.createElement("div"); d.innerHTML = T.html || "";
     var h = Array.prototype.filter.call(d.children, function(x){ return x.tagName === "H2"; })[n - 1];
     return { subject: T.subject, tema: String(T.title).replace(/^Exploración\s*-\s*/, ""), sec: h ? h.textContent.replace(/^\s*\d+\.\s*/, "").trim() : "" };

@@ -24,8 +24,8 @@
   };
   var B = [
     { type: "h", x: { es: "Antes de empezar", eu: "Hasi aurretik" } },
-    { type: "p", x: { es: "Esta web reúne la asignatura de <strong>Psicología de 2.º de Bachillerato</strong>: once temas de teoría, cada uno con sus tarjetas y su cuestionario, las fichas de los experimentos clásicos, casos clínicos para razonar y enlaces hacia lo que estudias en Filosofía. Sirve para repasar lo visto en clase, para adelantar y para preparar los exámenes.",
-                      eu: "Webgune honek <strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia biltzen du: hamaika teoria-gai, bakoitza bere txartelekin eta bere galdetegiarekin, esperimentu klasikoen fitxak, arrazoitzeko kasu klinikoak eta Filosofian ikasten duzunerako estekak. Ikasgelan ikusitakoa errepasatzeko, aurrea hartzeko eta azterketak prestatzeko balio du." } },
+    { type: "p", x: { es: "Esta web reúne la asignatura de <strong>Psicología de 2.º de Bachillerato</strong>: once temas de teoría, cada uno con sus tarjetas y su cuestionario, las fichas de los experimentos clásicos, casos clínicos para razonar y enlaces hacia la Filosofía. Sirve para estudiar, para repasar y para preparar los exámenes.",
+                      eu: "Webgune honek <strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia biltzen du: hamaika teoria-gai, bakoitza bere txartelekin eta bere galdetegiarekin, esperimentu klasikoen fitxak, arrazoitzeko kasu klinikoak eta Filosofiarako estekak. Ikasteko, errepasatzeko eta azterketak prestatzeko balio du." } },
     { type: "p", x: { es: "<strong>No hace falta registrarse</strong> ni instalar nada, y está en castellano y en euskera (botón 🌐). <strong>Tu avance se guarda en tu navegador</strong>: las tarjetas que ya dominas y tus mejores notas en los cuestionarios. La web no sabe quién eres y no envía tus respuestas a ningún sitio.",
                       eu: "<strong>Ez dago erregistratu beharrik</strong>, ezta ezer instalatu beharrik ere, eta gaztelaniaz eta euskaraz dago (🌐 botoia). <strong>Zure aurrerapena zure nabigatzailean gordetzen da</strong>: dagoeneko menderatzen dituzun txartelak eta galdetegietako zure notarik onenak. Webguneak ez daki nor zaren, eta ez ditu zure erantzunak inora bidaltzen." } },
     { type: "warn", x: { es: "Como el avance se guarda en el navegador, si cambias de dispositivo o borras los datos de navegación, empiezas de cero. El contenido, en cambio, sigue siempre ahí.",
@@ -53,8 +53,8 @@
                       eu: "Gai bakoitzaren oinean haren <strong>txartelak</strong> eta <strong>galdetegia</strong> dituzu, baita aurreko eta hurrengo gairako bidea ere." } },
 
     { type: "h", x: { es: "Los puentes con Filosofía", eu: "Filosofiarekiko zubiak" } },
-    { type: "p", x: { es: "El bloque <strong>Filosofian</strong>, al pie de cada tema, enlaza con lo que has estudiado en Filosofía de 1.º y con lo que ves en Historia de la Filosofía. Cada enlace dice a qué tema y a qué apartado lleva, y por qué tiene que ver. También las fichas de experimentos y los casos llevan los suyos.",
-                      eu: "Gai bakoitzaren oineko <strong>Filosofian</strong> blokeak 1. mailako Filosofian ikasi duzunarekin eta Filosofiaren Historian ikusten duzunarekin lotzen du. Esteka bakoitzak esaten du zein gaitara eta zein ataletara daraman, eta zergatik duen zerikusia. Esperimentuen fitxek eta kasuek ere badituzte beren estekak." } },
+    { type: "p", x: { es: "El bloque <strong>Filosofian</strong>, al pie de cada tema, enlaza con las webs de Filosofía de 1.º y de Historia de la Filosofía. Cada enlace dice a qué tema y a qué apartado lleva, y por qué tiene que ver. También las fichas de experimentos y los casos llevan los suyos.",
+                      eu: "Gai bakoitzaren oineko <strong>Filosofian</strong> blokeak gaia 1. mailako Filosofiako eta Filosofiaren Historiako webguneekin lotzen du. Esteka bakoitzak esaten du zein gaitara eta zein ataletara daraman, eta zergatik duen zerikusia. Esperimentuen fitxek eta kasuek ere badituzte beren estekak." } },
     { type: "warn", x: { es: "Esos enlaces llevan la marca ↗ y se abren en otra pestaña: son las webs de Filosofía 1.º y de Historia de la Filosofía. Para volver, cierra esa pestaña.",
                          eu: "Esteka horiek ↗ marka dute eta beste fitxa batean irekitzen dira: Filosofia 1. mailako eta Filosofiaren Historiako webguneak dira. Itzultzeko, itxi fitxa hori." } },
 
@@ -103,8 +103,8 @@
       { titulo: { es: "Ponte a prueba con el cuestionario.", eu: "Jarri zeure burua proban galdetegiarekin." }, texto: { es: "Lee la explicación de cada pregunta, sobre todo de las que falles, y vuelve al apartado del tema que no tenías claro.", eu: "Irakurri galdera bakoitzaren azalpena, batez ere huts egiten dituzunena, eta itzuli argi ez zenuen gaiaren atalera." }, view: "cuestionarios" },
       { titulo: { es: "Razona un caso.", eu: "Arrazoitu kasu bat." }, texto: { es: "Los casos piden aplicar lo aprendido a una situación nueva, que es lo que suelen pedir los exámenes.", eu: "Kasuek ikasitakoa egoera berri bati aplikatzea eskatzen dute, eta hori eskatu ohi dute azterketek." }, view: "casos_clinicos" }
     ] },
-    { type: "tip", x: { es: "Este plan sale del propio temario: ponerse a prueba y repartir los repasos son las dos técnicas de estudio con más respaldo, como explica el tema de la memoria.",
-                        eu: "Plan hau gai-zerrendatik bertatik dator: norbere burua proban jartzea eta errepasoak banatzea dira babesik handiena duten bi ikasketa-teknikak, memoriaren gaiak azaltzen duen bezala." } }
+    { type: "tip", x: { es: "Este plan sale de la propia teoría: ponerse a prueba y repartir los repasos son las dos técnicas de estudio con más respaldo, como explica el tema de la memoria.",
+                        eu: "Plan hau teoriatik bertatik dator: norbere burua proban jartzea eta errepasoak banatzea dira babesik handiena duten bi ikasketa-teknikak, memoriaren gaiak azaltzen duen bezala." } }
   ];
   function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function abre(v){ return v && document.getElementById(v) ? v : null; }

@@ -19,6 +19,8 @@ function expEsc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, c => (
 function expApartado(k, n){
   const T = typeof THEORY !== "undefined" ? THEORY[k] : null;
   if (!T) return (typeof window !== "undefined" && window.PSI_EXTERNOS && window.PSI_EXTERNOS[k + "/" + n]) || null;
+  /* n es el número que tenía el apartado al recibir nombre; si el orden cambió, «secn» dice cuál es (tools/apartados.js) */
+  if (T.secn && T.secn[n]) n = T.slug.indexOf(T.secn[n]) + 1;
   const d = document.createElement("div"); d.innerHTML = T.html || "";
   const h = [...d.children].filter(x => x.tagName === "H2")[n - 1];
   return { tema: String(T.title).replace(/^Exploración\s*-\s*/, ""), sec: h ? h.textContent.replace(/^\s*\d+\.\s*/, "").trim() : null };

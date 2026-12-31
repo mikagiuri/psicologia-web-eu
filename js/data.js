@@ -5,7 +5,7 @@ const SUBJECTS = {
   "name": "Psikologia",
   "kick": "2. Batxilergoa",
   "color": "var(--psi)",
-  "intro": "<strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia: hamaika teoria-gai, bakoitza bere txartel eta galdetegiekin, esperimentu klasikoak, arrazoitzeko kasu klinikoak eta Filosofian ikasten duzunarekiko zubiak. Zabalduz joango da.",
+  "intro": "<strong>Batxilergoko 2. mailako Psikologia</strong> irakasgaia: hamaika teoria-gai, bakoitza bere txartel eta galdetegiekin, esperimentu klasikoak, arrazoitzeko kasu klinikoak eta Filosofiarekiko zubiak. Zabalduz joango da.",
   "mats": [],
   "tools": [
    [
@@ -1736,7 +1736,7 @@ const QUIZZES = {
      "Helduen garuna ez dela aldatzen",
      "Esperientziak garuna aldatzen duela: atzeko hipokanpoa handiagoa zuten",
      "Gidatzeak memoria kaltetzen duela",
-     "Adimena jaiotzetikoa dela"
+     "Adimena jaiotzatikoa dela"
     ],
     "a": 1,
     "fb": "Plastikotasunaren adibide bat da: eta handiagoa zen lanbidean zenbat eta denbora gehiago eman."
@@ -2251,7 +2251,7 @@ const QUIZZES = {
     "o": [
      "Haurrek sariekin bakarrik ikasten dutela",
      "Eredu bati behatuz ikasten dela, errefortzu zuzenik gabe",
-     "Oldarkortasuna jaiotzetikoa dela",
+     "Oldarkortasuna jaiotzatikoa dela",
      "Beldurra baldintzatu egiten dela"
     ],
     "a": 1,
@@ -2401,7 +2401,7 @@ const QUIZZES = {
     "o": [
      "Bost urtetik aurrera lengoaia ezin dela inoiz ikasi",
      "Gramatikarako aldi kritiko bat egon daitekeela",
-     "Hiztegia jaiotzetikoa dela",
+     "Hiztegia jaiotzatikoa dela",
      "Sapir-Whorfen hipotesia egia dela"
     ],
     "a": 1,
@@ -2423,11 +2423,11 @@ const QUIZZES = {
     "o": [
      "Soldaduak hautatzeko",
      "Eskolan zein haurrek behar zuten laguntza jakiteko",
-     "Jaiotzetiko adimen finko bat neurtzeko",
+     "Jaiotzatiko adimen finko bat neurtzeko",
      "Immigrazioa murrizteko"
     ],
     "a": 1,
-    "fb": "Binetek ohartarazi zuen bere testak ez zuela neurtzen ezer finkorik, ezta jaiotzetikorik ere; hautatzeko eta diskriminatzeko erabilerak geroago etorri ziren."
+    "fb": "Binetek ohartarazi zuen bere testak ez zuela neurtzen ezer finkorik, ezta jaiotzatikorik ere; hautatzeko eta diskriminatzeko erabilerak geroago etorri ziren."
    },
    {
     "q": "Zer proposatu zuen Spearmanek g faktorearekin?",
@@ -3122,7 +3122,7 @@ const QUIZZES = {
     "o": [
      "Haien orientazioa edo identitatea",
      "Jasaten duten arbuioa eta diskriminazioa",
-     "Jaiotzetiko autoestimu falta",
+     "Jaiotzatiko autoestimu falta",
      "Droga gehiago kontsumitzea"
     ],
     "a": 1,
@@ -3243,7 +3243,7 @@ const QUIZZES = {
      "Esposizio hutsaren efektuagatik"
     ],
     "a": 1,
-    "fb": "Iraungitzen zailena den errefortzu-programa da, Skinnerrekin ikusi zenuen bezala."
+    "fb": "Iraungitzen zailena den errefortzu-programa da, Skinnerrek erakutsi zuen bezala."
    },
    {
     "q": "Zer iradokitzen du arratoien parkearen esperimentuak (Alexander)?",
